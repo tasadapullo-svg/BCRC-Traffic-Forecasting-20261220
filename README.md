@@ -6,6 +6,8 @@ The [SCI R3 figure and table review](paper/SCI_R3/) accompanies the archived R2 
 
 ### Additional westbound radar observations
 
+[M5.1 results and reproduction instructions](results_m5_1/README.md) cover causal one- and five-minute grids, station quality and retrospective queue-front estimates. Of 89 temporally separated episodes, 55 yielded an upstream propagation estimate. These observations describe the traffic process. They do not measure a forecasting gain.
+
 The [manifest](data_external/radar_FAST_R3/manifest.csv) lists 49 days from 11 September through 29 October 2023 and one overlap day on 13 November. These are 50 westbound mileposts from the [Vanderbilt FAST RDS raw archive](https://vanderbilt.app.box.com/s/w0x5qxua9u8b6hi225w8xn2l5gm36upf/folder/334090660405). They are excluded from the historical figures. Preserve missing values and exclude provider-smoothed columns. No independent hardware health flag is supplied.
 
 Raw provider files stay local. With requests, pandas and numpy installed, run `python data_external/radar_FAST_R3/fetch.py` to retrieve the listed days. With the original 13 November R3 file under data_external/radar, run `python data_external/radar_FAST_R3/verify.py` to rebuild the manifest and [lane comparison](data_external/radar_FAST_R3/overlap.json). Compare regenerated hashes with the committed manifest.

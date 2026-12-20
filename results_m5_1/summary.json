@@ -1,0 +1,27 @@
+{
+  "days": 49,
+  "raw": 9034175,
+  "main": 6950767,
+  "candidate": 105,
+  "censored": 16,
+  "event_days": 44,
+  "wave_days": 37,
+  "median_day_bootstrap_95": [
+    11.320903,
+    18.87864591249988
+  ],
+  "min_kmh": 3.1601664,
+  "max_kmh": 35.11296,
+  "events": 89,
+  "upstream": 55,
+  "downstream": 0,
+  "unresolved": 34,
+  "below8": 10,
+  "within8_25": 39,
+  "above25": 6,
+  "p5_kmh": 6.10549518,
+  "p25_kmh": 9.584003800000001,
+  "p50_kmh": 16.415309,
+  "p75_kmh": 21.4040055,
+  "p95_kmh": 28.968192
+}

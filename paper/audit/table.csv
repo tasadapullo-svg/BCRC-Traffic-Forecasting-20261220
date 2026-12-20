@@ -1,0 +1,5 @@
+Dataset,Backbone,Val. MAE (mph),Width (mph),Shock coverage,Blocks,Zero check
+METR-LA,GWNet,3.086,22.900,81.60%,24,Pass
+METR-LA,Quantile-DLinear,3.870,38.197,73.15%,24,Pass
+I-24W,GWNet,3.086,14.178,38.97%,6,Pass
+I-24W,Quantile-DLinear,3.940,14.687,5.15%,6,Fail*

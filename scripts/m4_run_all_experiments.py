@@ -1,3 +1,4 @@
+from pathlib import Path
 import os
 import sys
 import json
@@ -8,12 +9,12 @@ import numpy as np
 import torch
 from torch.utils.data import DataLoader
 
-PREP_DIR = str(__import__('pathlib').Path(__file__).resolve().parents[0]) + ''
+PREP_DIR = str(Path(__file__).resolve().parents[1])
 SCRIPT_DIR = os.path.join(PREP_DIR, "scripts")
 M3_LOGS = os.path.join(PREP_DIR, "results_step3_falsification", "m3_logs")
 M35_LOGS = os.path.join(PREP_DIR, "results_step3_falsification", "m3_5_logs")
 M4_OUT = os.path.join(PREP_DIR, "results_step4_final_package")
-UPLOAD_DIR = str(__import__('pathlib').Path(__file__).resolve().parents[0]) + '/generated'
+UPLOAD_DIR = str(Path(__file__).resolve().parents[1]) + '/generated'
 os.makedirs(M4_OUT, exist_ok=True)
 os.makedirs(UPLOAD_DIR, exist_ok=True)
 

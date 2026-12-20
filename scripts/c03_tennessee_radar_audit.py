@@ -1,3 +1,4 @@
+from pathlib import Path
 import os
 import re
 import gzip
@@ -10,8 +11,8 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-RADAR_DIR = str(__import__('pathlib').Path(__file__).resolve().parents[0]) + '/data_external/radar'
-PREP_DIR = str(__import__('pathlib').Path(__file__).resolve().parents[0]) + ''
+RADAR_DIR = str(Path(__file__).resolve().parents[1]) + '/data_external/radar'
+PREP_DIR = str(Path(__file__).resolve().parents[1])
 OUT_DATA = os.path.join(PREP_DIR, "data_processed")
 OUT_RES = os.path.join(PREP_DIR, "results_c03")
 os.makedirs(OUT_DATA, exist_ok=True)

@@ -1,3 +1,4 @@
+from pathlib import Path
 import os
 import json
 import time
@@ -8,7 +9,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-PREP_DIR = str(__import__('pathlib').Path(__file__).resolve().parents[0]) + ''
+PREP_DIR = str(Path(__file__).resolve().parents[1])
 OUT_DIR = os.path.join(PREP_DIR, "results_c04")
 os.makedirs(OUT_DIR, exist_ok=True)
 

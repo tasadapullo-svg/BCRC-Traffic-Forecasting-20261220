@@ -1,3 +1,4 @@
+from pathlib import Path
 import os
 import re
 import gzip
@@ -10,8 +11,8 @@ import numpy as np
 import pandas as pd
 import diptest
 
-RADAR_DIR = str(__import__('pathlib').Path(__file__).resolve().parents[0]) + '/data_external/radar'
-PREP_DIR = str(__import__('pathlib').Path(__file__).resolve().parents[0]) + ''
+RADAR_DIR = str(Path(__file__).resolve().parents[1]) + '/data_external/radar'
+PREP_DIR = str(Path(__file__).resolve().parents[1])
 ROOT_OUT = os.path.join(PREP_DIR, "results_step3_falsification")
 DATA_M1 = os.path.join(ROOT_OUT, "data_m1")
 LOGS_M1 = os.path.join(ROOT_OUT, "m1_logs")

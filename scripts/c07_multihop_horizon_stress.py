@@ -1,3 +1,4 @@
+from pathlib import Path
 import os
 import sys
 import json
@@ -6,7 +7,7 @@ import numpy as np
 import torch
 from sklearn.metrics import roc_auc_score
 
-SCRIPT_DIR = str(__import__('pathlib').Path(__file__).resolve().parents[0]) + '/scripts'
+SCRIPT_DIR = str(Path(__file__).resolve().parents[1]) + '/scripts'
 sys.path.insert(0, SCRIPT_DIR)
 
 from c04_stgnn_regime_collapse_gate import (

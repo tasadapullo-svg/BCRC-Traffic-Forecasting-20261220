@@ -1,3 +1,4 @@
+from pathlib import Path
 import os
 import sys
 import json
@@ -5,7 +6,7 @@ import time
 import numpy as np
 import torch
 
-PREP_DIR = str(__import__('pathlib').Path(__file__).resolve().parents[0]) + ''
+PREP_DIR = str(Path(__file__).resolve().parents[1])
 SCRIPT_DIR = os.path.join(PREP_DIR, "scripts")
 M3_LOGS = os.path.join(PREP_DIR, "results_step3_falsification", "m3_logs")
 os.makedirs(M3_LOGS, exist_ok=True)

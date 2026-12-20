@@ -164,7 +164,8 @@ def run_sentinel_for_model(label, pkg, model, mean_s, std_s, t_te_start, t_te_en
         with torch.no_grad():
             for i in range(upto_k + 1):
                 x, y, m = ds_obj[i]
-                xb = torch.from_numpy(x[None, ...]).to(DEVICE)
+                # Match strides across original and copied arrays for exact CUDA replay.
+                xb = torch.from_numpy(np.ascontiguousarray(x)[None, ...]).to(DEVICE)
                 qs.append((model(xb) * std_s + mean_s).cpu().numpy()[0, hi])
                 ys.append(y[hi])
                 ms.append(m[hi])

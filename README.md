@@ -1,5 +1,15 @@
 # BCRC for traffic speed forecasting
 
+**When do downstream traffic observations improve asymmetric prediction intervals for freeway speeds at congestion onset?**
+
+The [SCI R3 figure and table review](paper/SCI_R3/) accompanies the archived R2 workflow below. With identical output bounds, the saved California intervals match asymmetric CQR-PID exactly at all three horizons. The original p-values below compare against the unbounded implementation. The [diagnostic results](i24_audit.json) separate event triggers from dynamic wave alignment and record a zero-difference GPU replay after matching input strides. Historical flags remain in the original tables.
+
+### Additional westbound radar observations
+
+The [manifest](data_external/radar_FAST_R3/manifest.csv) lists 49 days from 11 September through 29 October 2023 and one overlap day on 13 November. These are 50 westbound mileposts from the [Vanderbilt FAST RDS raw archive](https://vanderbilt.app.box.com/s/w0x5qxua9u8b6hi225w8xn2l5gm36upf/folder/334090660405). They are excluded from the historical figures. Preserve missing values and exclude provider-smoothed columns. No independent hardware health flag is supplied.
+
+Raw provider files stay local. With requests, pandas and numpy installed, run `python data_external/radar_FAST_R3/fetch.py` to retrieve the listed days. With the original 13 November R3 file under data_external/radar, run `python data_external/radar_FAST_R3/verify.py` to rebuild the manifest and [lane comparison](data_external/radar_FAST_R3/overlap.json). Compare regenerated hashes with the committed manifest.
+
 This repository accompanies a study of observability-aware conformal calibration for highway speed forecasts. It records how interval width, missed speed drops and warning changes vary across traffic conditions. The primary evidence is the **SCI R2** analysis of METR-LA, PEMS-BAY and both directions of Tennessee I-24.
 
 **Start with the [404 metric checks](paper/audit/metrics.csv), [paired tests](paper/audit/tests.csv) and [backbone table](paper/audit/table.csv).** The figures and CSV files can be read directly on GitHub. The sample archive is complete in revisions that contain [samples/index.json](samples/index.json).

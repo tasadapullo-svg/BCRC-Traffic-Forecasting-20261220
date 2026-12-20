@@ -1,0 +1,420 @@
+{
+  "official_diptest_used": true,
+  "n_boot": 2000,
+  "physical_field_audit": [
+    {
+      "dataset": "Tennessee_I24_W_5min",
+      "shape_T_N": [
+        2016,
+        83
+      ],
+      "step_min": 5,
+      "valid_ratio": 0.9806,
+      "missing_ratio": 0.0194,
+      "full_lwr_capable": true,
+      "fields": "v, q, o + milepost + direction (Full LWR Corridor)"
+    },
+    {
+      "dataset": "Tennessee_I24_E_5min",
+      "shape_T_N": [
+        2016,
+        77
+      ],
+      "step_min": 5,
+      "valid_ratio": 0.9791,
+      "missing_ratio": 0.0209,
+      "full_lwr_capable": true,
+      "fields": "v, q, o + milepost + direction (Full LWR Corridor)"
+    },
+    {
+      "dataset": "Tennessee_I24_W_1min",
+      "shape_T_N": [
+        10080,
+        83
+      ],
+      "step_min": 1,
+      "valid_ratio": 0.9792,
+      "missing_ratio": 0.0208,
+      "full_lwr_capable": true,
+      "fields": "v, q, o + milepost + direction (Full LWR Corridor, 1-min)"
+    },
+    {
+      "dataset": "METR-LA_5min",
+      "shape_T_N": [
+        8064,
+        207
+      ],
+      "step_min": 5,
+      "valid_ratio": 0.8735,
+      "missing_ratio": 0.1265,
+      "full_lwr_capable": false,
+      "fields": "v ONLY + graph adjacency (Empirical Propagation Benchmark; NO q/o)"
+    },
+    {
+      "dataset": "PEMS-BAY_5min",
+      "shape_T_N": [
+        8064,
+        325
+      ],
+      "step_min": 5,
+      "valid_ratio": 0.9999,
+      "missing_ratio": 0.0001,
+      "full_lwr_capable": false,
+      "fields": "v ONLY + graph adjacency (Empirical Propagation Benchmark; NO q/o)"
+    }
+  ],
+  "tennessee_1min_shockwaves": {
+    "I24_E": {
+      "pair_events_1min": 66,
+      "independent_episodes_60min": 15,
+      "median_wave_speed_kmh": 9.656040000000138,
+      "iqr_wave_speed_kmh": [
+        7.862775428571491,
+        15.932466000000055
+      ],
+      "median_lag_min": 3.0
+    },
+    "I24_W": {
+      "pair_events_1min": 107,
+      "independent_episodes_60min": 22,
+      "median_wave_speed_kmh": 12.874719999999954,
+      "iqr_wave_speed_kmh": [
+        9.656039999999907,
+        19.312079999999934
+      ],
+      "median_lag_min": 3.0
+    },
+    "I40_E": {
+      "pair_events_1min": 10,
+      "independent_episodes_60min": 6,
+      "median_wave_speed_kmh": 12.874720000000183,
+      "iqr_wave_speed_kmh": [
+        10.259542500000103,
+        17.70274000000025
+      ],
+      "median_lag_min": 3.0
+    },
+    "I40_W": {
+      "pair_events_1min": 13,
+      "independent_episodes_60min": 7,
+      "median_wave_speed_kmh": 12.874720000000183,
+      "iqr_wave_speed_kmh": [
+        7.72483200000011,
+        24.1401
+      ],
+      "median_lag_min": 3.0
+    }
+  },
+  "station_wise_bimodality": {
+    "Tennessee_I24_W_5min": {
+      "h3_15min": {
+        "pooled_n": 20337,
+        "pooled_dip": 0.00161,
+        "pooled_pval": 0.9975,
+        "pooled_valley": {
+          "valley_share_30_45": 0.586468013964695,
+          "valley_min_density": 0.025197934595524957,
+          "low_peak_density": 0.016798623063683307,
+          "high_peak_density": 0.02073272682567003,
+          "valley_to_peak_ratio": 1.350205550448893
+        },
+        "stations_tested_ge30": 50,
+        "stations_total": 83,
+        "station_sig_p05_count": 12,
+        "station_sig_p05_ratio": 0.24,
+        "station_sig_p01_count": 9,
+        "station_sig_p01_ratio": 0.18,
+        "station_median_dip": 0.03168,
+        "station_median_valley_to_peak_ratio": 0.1443
+      },
+      "h6_30min": {
+        "pooled_n": 20318,
+        "pooled_dip": 0.00585,
+        "pooled_pval": 0.0,
+        "pooled_valley": {
+          "valley_share_30_45": 0.5607343242445123,
+          "valley_min_density": 0.023823587320338648,
+          "low_peak_density": 0.015692065367198266,
+          "high_peak_density": 0.01929513683796023,
+          "valley_to_peak_ratio": 1.3691252241279672
+        },
+        "stations_tested_ge30": 50,
+        "stations_total": 83,
+        "station_sig_p05_count": 31,
+        "station_sig_p05_ratio": 0.62,
+        "station_sig_p01_count": 29,
+        "station_sig_p01_ratio": 0.58,
+        "station_median_dip": 0.05036,
+        "station_median_valley_to_peak_ratio": 0.1147
+      },
+      "h12_60min": {
+        "pooled_n": 20282,
+        "pooled_dip": 0.01576,
+        "pooled_pval": 0.0,
+        "pooled_valley": {
+          "valley_share_30_45": 0.5251947539690366,
+          "valley_min_density": 0.021675459789951185,
+          "low_peak_density": 0.013411567476948869,
+          "high_peak_density": 0.017139194319806716,
+          "valley_to_peak_ratio": 1.429661914204104
+        },
+        "stations_tested_ge30": 50,
+        "stations_total": 83,
+        "station_sig_p05_count": 36,
+        "station_sig_p05_ratio": 0.72,
+        "station_sig_p01_count": 34,
+        "station_sig_p01_ratio": 0.68,
+        "station_median_dip": 0.07717,
+        "station_median_valley_to_peak_ratio": 0.051
+      }
+    },
+    "Tennessee_I24_E_5min": {
+      "h3_15min": {
+        "pooled_n": 14648,
+        "pooled_dip": 0.00649,
+        "pooled_pval": 0.0005,
+        "pooled_valley": {
+          "valley_share_30_45": 0.5509284543965046,
+          "valley_min_density": 0.017695248498088477,
+          "low_peak_density": 0.012725286728563627,
+          "high_peak_density": 0.023921354451119606,
+          "valley_to_peak_ratio": 1.0142149184262783
+        },
+        "stations_tested_ge30": 46,
+        "stations_total": 77,
+        "station_sig_p05_count": 9,
+        "station_sig_p05_ratio": 0.1957,
+        "station_sig_p01_count": 6,
+        "station_sig_p01_ratio": 0.1304,
+        "station_median_dip": 0.03377,
+        "station_median_valley_to_peak_ratio": 0.1429
+      },
+      "h6_30min": {
+        "pooled_n": 14627,
+        "pooled_dip": 0.00618,
+        "pooled_pval": 0.0005,
+        "pooled_valley": {
+          "valley_share_30_45": 0.5216380665891844,
+          "valley_min_density": 0.01564230532576742,
+          "low_peak_density": 0.011485608805633417,
+          "high_peak_density": 0.022451630546250084,
+          "valley_to_peak_ratio": 0.9740916151976907
+        },
+        "stations_tested_ge30": 46,
+        "stations_total": 77,
+        "station_sig_p05_count": 20,
+        "station_sig_p05_ratio": 0.4348,
+        "station_sig_p01_count": 14,
+        "station_sig_p01_ratio": 0.3043,
+        "station_median_dip": 0.04506,
+        "station_median_valley_to_peak_ratio": 0.0707
+      },
+      "h12_60min": {
+        "pooled_n": 14590,
+        "pooled_dip": 0.00658,
+        "pooled_pval": 0.0,
+        "pooled_valley": {
+          "valley_share_30_45": 0.49108978752570254,
+          "valley_min_density": 0.014694996572995202,
+          "low_peak_density": 0.010171350239890336,
+          "high_peak_density": 0.021028101439342015,
+          "valley_to_peak_ratio": 1.0048012181716857
+        },
+        "stations_tested_ge30": 46,
+        "stations_total": 77,
+        "station_sig_p05_count": 25,
+        "station_sig_p05_ratio": 0.5435,
+        "station_sig_p01_count": 21,
+        "station_sig_p01_ratio": 0.4565,
+        "station_median_dip": 0.05731,
+        "station_median_valley_to_peak_ratio": 0.0
+      }
+    },
+    "Tennessee_I24_W_1min": {
+      "h15_15min": {
+        "pooled_n": 98882,
+        "pooled_dip": 0.00174,
+        "pooled_pval": 0.985,
+        "pooled_valley": {
+          "valley_share_30_45": 0.5668372403470804,
+          "valley_min_density": 0.02385402759234535,
+          "low_peak_density": 0.014504187401383662,
+          "high_peak_density": 0.020411053121333494,
+          "valley_to_peak_ratio": 1.386380079709057
+        },
+        "stations_tested_ge30": 61,
+        "stations_total": 83,
+        "station_sig_p05_count": 35,
+        "station_sig_p05_ratio": 0.5738,
+        "station_sig_p01_count": 29,
+        "station_sig_p01_ratio": 0.4754,
+        "station_median_dip": 0.02697,
+        "station_median_valley_to_peak_ratio": 0.289
+      },
+      "h30_30min": {
+        "pooled_n": 98782,
+        "pooled_dip": 0.00394,
+        "pooled_pval": 0.042,
+        "pooled_valley": {
+          "valley_share_30_45": 0.5479743273065943,
+          "valley_min_density": 0.022924957218222505,
+          "low_peak_density": 0.01375092398513523,
+          "high_peak_density": 0.01897587006490679,
+          "valley_to_peak_ratio": 1.4191939276697334
+        },
+        "stations_tested_ge30": 61,
+        "stations_total": 83,
+        "station_sig_p05_count": 43,
+        "station_sig_p05_ratio": 0.7049,
+        "station_sig_p01_count": 39,
+        "station_sig_p01_ratio": 0.6393,
+        "station_median_dip": 0.03763,
+        "station_median_valley_to_peak_ratio": 0.1948
+      },
+      "h60_60min": {
+        "pooled_n": 98612,
+        "pooled_dip": 0.01103,
+        "pooled_pval": 0.0,
+        "pooled_valley": {
+          "valley_share_30_45": 0.5195006692897416,
+          "valley_min_density": 0.021253372826682354,
+          "low_peak_density": 0.012554015946115923,
+          "high_peak_density": 0.01719989450406768,
+          "valley_to_peak_ratio": 1.4463507699655471
+        },
+        "stations_tested_ge30": 61,
+        "stations_total": 83,
+        "station_sig_p05_count": 42,
+        "station_sig_p05_ratio": 0.6885,
+        "station_sig_p01_count": 41,
+        "station_sig_p01_ratio": 0.6721,
+        "station_median_dip": 0.04583,
+        "station_median_valley_to_peak_ratio": 0.086
+      }
+    },
+    "METR-LA_5min": {
+      "h3_15min": {
+        "pooled_n": 240655,
+        "pooled_dip": 0.00952,
+        "pooled_pval": 0.0,
+        "pooled_valley": {
+          "valley_share_30_45": 0.31361492593131246,
+          "valley_min_density": 0.017116619226693813,
+          "low_peak_density": 0.01990567409777482,
+          "high_peak_density": 0.034126862105503725,
+          "valley_to_peak_ratio": 0.6567216987124909
+        },
+        "stations_tested_ge30": 198,
+        "stations_total": 207,
+        "station_sig_p05_count": 107,
+        "station_sig_p05_ratio": 0.5404,
+        "station_sig_p01_count": 99,
+        "station_sig_p01_ratio": 0.5,
+        "station_median_dip": 0.0222,
+        "station_median_valley_to_peak_ratio": 0.1715
+      },
+      "h6_30min": {
+        "pooled_n": 238810,
+        "pooled_dip": 0.00794,
+        "pooled_pval": 0.0,
+        "pooled_valley": {
+          "valley_share_30_45": 0.2898287341401114,
+          "valley_min_density": 0.01579665843138897,
+          "low_peak_density": 0.018222017503454632,
+          "high_peak_density": 0.03254302583643901,
+          "valley_to_peak_ratio": 0.6486912387006922
+        },
+        "stations_tested_ge30": 198,
+        "stations_total": 207,
+        "station_sig_p05_count": 121,
+        "station_sig_p05_ratio": 0.6111,
+        "station_sig_p01_count": 113,
+        "station_sig_p01_ratio": 0.5707,
+        "station_median_dip": 0.02864,
+        "station_median_valley_to_peak_ratio": 0.1355
+      },
+      "h12_60min": {
+        "pooled_n": 236555,
+        "pooled_dip": 0.00909,
+        "pooled_pval": 0.0,
+        "pooled_valley": {
+          "valley_share_30_45": 0.2571790915431929,
+          "valley_min_density": 0.013902897846166854,
+          "low_peak_density": 0.016263448246707952,
+          "high_peak_density": 0.030315148696920376,
+          "valley_to_peak_ratio": 0.6261367062069173
+        },
+        "stations_tested_ge30": 198,
+        "stations_total": 207,
+        "station_sig_p05_count": 123,
+        "station_sig_p05_ratio": 0.6212,
+        "station_sig_p01_count": 118,
+        "station_sig_p01_ratio": 0.596,
+        "station_median_dip": 0.0354,
+        "station_median_valley_to_peak_ratio": 0.0857
+      }
+    },
+    "PEMS-BAY_5min": {
+      "h3_15min": {
+        "pooled_n": 217762,
+        "pooled_dip": 0.00578,
+        "pooled_pval": 0.0,
+        "pooled_valley": {
+          "valley_share_30_45": 0.3428651463524398,
+          "valley_min_density": 0.02082089620778648,
+          "low_peak_density": 0.022630210964263736,
+          "high_peak_density": 0.04105766846373563,
+          "valley_to_peak_ratio": 0.6830586196659838
+        },
+        "stations_tested_ge30": 309,
+        "stations_total": 325,
+        "station_sig_p05_count": 171,
+        "station_sig_p05_ratio": 0.5534,
+        "station_sig_p01_count": 156,
+        "station_sig_p01_ratio": 0.5049,
+        "station_median_dip": 0.02821,
+        "station_median_valley_to_peak_ratio": 0.2029
+      },
+      "h6_30min": {
+        "pooled_n": 217761,
+        "pooled_dip": 0.00596,
+        "pooled_pval": 0.0,
+        "pooled_valley": {
+          "valley_share_30_45": 0.3010134964479406,
+          "valley_min_density": 0.018043634994328643,
+          "low_peak_density": 0.020058688194855828,
+          "high_peak_density": 0.0359421567682,
+          "valley_to_peak_ratio": 0.672002211619721
+        },
+        "stations_tested_ge30": 309,
+        "stations_total": 325,
+        "station_sig_p05_count": 218,
+        "station_sig_p05_ratio": 0.7055,
+        "station_sig_p01_count": 204,
+        "station_sig_p01_ratio": 0.6602,
+        "station_median_dip": 0.03909,
+        "station_median_valley_to_peak_ratio": 0.13
+      },
+      "h12_60min": {
+        "pooled_n": 217756,
+        "pooled_dip": 0.00519,
+        "pooled_pval": 0.0015,
+        "pooled_valley": {
+          "valley_share_30_45": 0.24366722386524367,
+          "valley_min_density": 0.014570436635500285,
+          "low_peak_density": 0.01655614541045941,
+          "high_peak_density": 0.03214423483164643,
+          "valley_to_peak_ratio": 0.6315989573879551
+        },
+        "stations_tested_ge30": 309,
+        "stations_total": 325,
+        "station_sig_p05_count": 236,
+        "station_sig_p05_ratio": 0.7638,
+        "station_sig_p01_count": 221,
+        "station_sig_p01_ratio": 0.7152,
+        "station_median_dip": 0.05116,
+        "station_median_valley_to_peak_ratio": 0.0785
+      }
+    }
+  }
+}

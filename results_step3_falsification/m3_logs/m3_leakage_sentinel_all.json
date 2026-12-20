@@ -1,0 +1,65 @@
+{
+  "ALL_DATASETS_PASS": true,
+  "datasets": [
+    {
+      "dataset": "Tennessee_I24_W",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true,
+      "per_method_max_abs_diff": {
+        "Asymmetric_CQR": 0.0,
+        "Asymmetric_CQR_PID": 0.0,
+        "CONTINA": 0.0,
+        "CPTC": 0.0,
+        "CoRel": 0.0,
+        "LWR_Queue_Warning": 0.0,
+        "KW_BCRC": 0.0,
+        "CF2_Reverse": 0.0
+      }
+    },
+    {
+      "dataset": "Tennessee_I24_E",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true,
+      "per_method_max_abs_diff": {
+        "Asymmetric_CQR": 0.0,
+        "Asymmetric_CQR_PID": 0.0,
+        "CONTINA": 0.0,
+        "CPTC": 0.0,
+        "CoRel": 0.0,
+        "LWR_Queue_Warning": 0.0,
+        "KW_BCRC": 0.0,
+        "CF2_Reverse": 0.0
+      }
+    },
+    {
+      "dataset": "METR-LA",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true,
+      "per_method_max_abs_diff": {
+        "Asymmetric_CQR": 0.0,
+        "Asymmetric_CQR_PID": 0.0,
+        "CONTINA": 0.0,
+        "CPTC": 0.0,
+        "CoRel": 0.0,
+        "LWR_Queue_Warning": 0.0,
+        "KW_BCRC": 0.0,
+        "CF2_Reverse": 0.0
+      }
+    },
+    {
+      "dataset": "PEMS-BAY",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true,
+      "per_method_max_abs_diff": {
+        "Asymmetric_CQR": 0.0,
+        "Asymmetric_CQR_PID": 0.0,
+        "CONTINA": 0.0,
+        "CPTC": 0.0,
+        "CoRel": 0.0,
+        "LWR_Queue_Warning": 0.0,
+        "KW_BCRC": 0.0,
+        "CF2_Reverse": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "dataset": "Tennessee_I24_W",
+  "overall_max_abs_diff": 0.0,
+  "ALL_CHECKS_ZERO_LEAKAGE": true,
+  "checks": [
+    {
+      "mode": "FUTURE_NAN",
+      "test_local_k": 55,
+      "t_raw": 1690,
+      "x_max_abs_diff": 0.0,
+      "model_pred_max_abs_diff": 0.0,
+      "aci_delayed_max_abs_diff": 0.0,
+      "conformal_pid_max_abs_diff": 0.0,
+      "pass_zero_diff": true
+    },
+    {
+      "mode": "FUTURE_NAN",
+      "test_local_k": 129,
+      "t_raw": 1764,
+      "x_max_abs_diff": 0.0,
+      "model_pred_max_abs_diff": 0.0,
+      "aci_delayed_max_abs_diff": 0.0,
+      "conformal_pid_max_abs_diff": 0.0,
+      "pass_zero_diff": true
+    },
+    {
+      "mode": "FUTURE_NAN",
+      "test_local_k": 202,
+      "t_raw": 1837,
+      "x_max_abs_diff": 0.0,
+      "model_pred_max_abs_diff": 0.0,
+      "aci_delayed_max_abs_diff": 0.0,
+      "conformal_pid_max_abs_diff": 0.0,
+      "pass_zero_diff": true
+    },
+    {
+      "mode": "FUTURE_NAN",
+      "test_local_k": 276,
+      "t_raw": 1911,
+      "x_max_abs_diff": 0.0,
+      "model_pred_max_abs_diff": 0.0,
+      "aci_delayed_max_abs_diff": 0.0,
+      "conformal_pid_max_abs_diff": 0.0,
+      "pass_zero_diff": true
+    },
+    {
+      "mode": "FUTURE_NAN",
+      "test_local_k": 332,
+      "t_raw": 1967,
+      "x_max_abs_diff": 0.0,
+      "model_pred_max_abs_diff": 0.0,
+      "aci_delayed_max_abs_diff": 0.0,
+      "conformal_pid_max_abs_diff": 0.0,
+      "pass_zero_diff": true
+    },
+    {
+      "mode": "FUTURE_EXTREME_9999",
+      "test_local_k": 55,
+      "t_raw": 1690,
+      "x_max_abs_diff": 0.0,
+      "model_pred_max_abs_diff": 0.0,
+      "aci_delayed_max_abs_diff": 0.0,
+      "conformal_pid_max_abs_diff": 0.0,
+      "pass_zero_diff": true
+    },
+    {
+      "mode": "FUTURE_EXTREME_9999",
+      "test_local_k": 129,
+      "t_raw": 1764,
+      "x_max_abs_diff": 0.0,
+      "model_pred_max_abs_diff": 0.0,
+      "aci_delayed_max_abs_diff": 0.0,
+      "conformal_pid_max_abs_diff": 0.0,
+      "pass_zero_diff": true
+    },
+    {
+      "mode": "FUTURE_EXTREME_9999",
+      "test_local_k": 202,
+      "t_raw": 1837,
+      "x_max_abs_diff": 0.0,
+      "model_pred_max_abs_diff": 0.0,
+      "aci_delayed_max_abs_diff": 0.0,
+      "conformal_pid_max_abs_diff": 0.0,
+      "pass_zero_diff": true
+    },
+    {
+      "mode": "FUTURE_EXTREME_9999",
+      "test_local_k": 276,
+      "t_raw": 1911,
+      "x_max_abs_diff": 0.0,
+      "model_pred_max_abs_diff": 0.0,
+      "aci_delayed_max_abs_diff": 0.0,
+      "conformal_pid_max_abs_diff": 0.0,
+      "pass_zero_diff": true
+    },
+    {
+      "mode": "FUTURE_EXTREME_9999",
+      "test_local_k": 332,
+      "t_raw": 1967,
+      "x_max_abs_diff": 0.0,
+      "model_pred_max_abs_diff": 0.0,
+      "aci_delayed_max_abs_diff": 0.0,
+      "conformal_pid_max_abs_diff": 0.0,
+      "pass_zero_diff": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "ALL_DATASETS_PASS": true,
+  "datasets": [
+    {
+      "dataset": "Tennessee_I24_W",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true
+    },
+    {
+      "dataset": "Tennessee_I24_E",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true
+    },
+    {
+      "dataset": "METR-LA",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true
+    },
+    {
+      "dataset": "PEMS-BAY",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true
+    }
+  ]
+}

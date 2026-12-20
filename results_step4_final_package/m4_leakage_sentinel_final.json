@@ -1,0 +1,35 @@
+{
+  "ALL_PASS": false,
+  "checks": [
+    {
+      "target": "Tennessee_I24_W_GWNet_Std",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true
+    },
+    {
+      "target": "Tennessee_I24_W_QuantileDLinear",
+      "overall_max_abs_diff": 7.62939453125e-06,
+      "PASS_ZERO_LEAKAGE": false
+    },
+    {
+      "target": "Tennessee_I24_E_GWNet_Std",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true
+    },
+    {
+      "target": "METR-LA_GWNet_Std",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true
+    },
+    {
+      "target": "METR-LA_QuantileDLinear",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true
+    },
+    {
+      "target": "PEMS-BAY_GWNet_Std",
+      "overall_max_abs_diff": 0.0,
+      "PASS_ZERO_LEAKAGE": true
+    }
+  ]
+}

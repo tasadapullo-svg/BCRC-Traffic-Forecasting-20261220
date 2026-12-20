@@ -1,0 +1,2171 @@
+{
+  "second_backbone_dlinear": {
+    "Tennessee_I24_W": {
+      "val_mae_mph": 3.9397,
+      "horizons": {
+        "h6_30min": {
+          "Split_CP": {
+            "n_blocks": 6,
+            "block_steps": 72,
+            "overall_cov": {
+              "val": 0.872,
+              "ci95": [
+                0.8553,
+                0.892
+              ],
+              "n": 30196
+            },
+            "free_flow_cov": {
+              "val": 0.8844,
+              "ci95": [
+                0.8624,
+                0.9122
+              ],
+              "n": 27507
+            },
+            "expost_transition_cov": {
+              "val": 0.7725,
+              "ci95": [
+                0.6692,
+                0.8944
+              ],
+              "n": 2541
+            },
+            "exante_highrisk_cov": {
+              "val": 0.7448,
+              "ci95": [
+                0.6383,
+                0.8821
+              ],
+              "n": 2692
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.1566,
+              "ci95": [
+                0.0798,
+                0.2149
+              ],
+              "n": 2541
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.1252,
+              "ci95": [
+                0.0629,
+                0.1746
+              ],
+              "n": 2692
+            },
+            "shock_onset_cov": {
+              "val": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n": 95
+            },
+            "mean_width_mph": {
+              "val": 5.3075,
+              "ci95": [
+                5.3075,
+                5.3075
+              ],
+              "n": 30196
+            },
+            "L_eng_raw": {
+              "val": 1.0973,
+              "ci95": [
+                1.0159,
+                1.2062
+              ],
+              "n": 30196
+            },
+            "L_eng_net": {
+              "val": 1.0973,
+              "ci95": [
+                1.0159,
+                1.2062
+              ],
+              "n": 30196
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "CQR": {
+            "n_blocks": 6,
+            "block_steps": 72,
+            "overall_cov": {
+              "val": 0.7031,
+              "ci95": [
+                0.6319,
+                0.7721
+              ],
+              "n": 30196
+            },
+            "free_flow_cov": {
+              "val": 0.6833,
+              "ci95": [
+                0.6052,
+                0.7574
+              ],
+              "n": 27507
+            },
+            "expost_transition_cov": {
+              "val": 0.9264,
+              "ci95": [
+                0.8733,
+                0.9757
+              ],
+              "n": 2541
+            },
+            "exante_highrisk_cov": {
+              "val": 0.9194,
+              "ci95": [
+                0.8704,
+                0.9707
+              ],
+              "n": 2692
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.0736,
+              "ci95": [
+                0.0243,
+                0.1267
+              ],
+              "n": 2541
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0383,
+              "ci95": [
+                0.0094,
+                0.0624
+              ],
+              "n": 2692
+            },
+            "shock_onset_cov": {
+              "val": 0.0105,
+              "ci95": [
+                0.0,
+                0.0333
+              ],
+              "n": 95
+            },
+            "mean_width_mph": {
+              "val": 8.9909,
+              "ci95": [
+                6.357,
+                11.6163
+              ],
+              "n": 30196
+            },
+            "L_eng_raw": {
+              "val": 1.8388,
+              "ci95": [
+                1.5283,
+                2.1602
+              ],
+              "n": 30196
+            },
+            "L_eng_net": {
+              "val": 1.8388,
+              "ci95": [
+                1.5283,
+                2.1602
+              ],
+              "n": 30196
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Conformal_PID": {
+            "n_blocks": 6,
+            "block_steps": 72,
+            "overall_cov": {
+              "val": 0.8868,
+              "ci95": [
+                0.8692,
+                0.9054
+              ],
+              "n": 30196
+            },
+            "free_flow_cov": {
+              "val": 0.8976,
+              "ci95": [
+                0.8769,
+                0.9216
+              ],
+              "n": 27507
+            },
+            "expost_transition_cov": {
+              "val": 0.804,
+              "ci95": [
+                0.7113,
+                0.9072
+              ],
+              "n": 2541
+            },
+            "exante_highrisk_cov": {
+              "val": 0.7782,
+              "ci95": [
+                0.6793,
+                0.9003
+              ],
+              "n": 2692
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.1366,
+              "ci95": [
+                0.0676,
+                0.1917
+              ],
+              "n": 2541
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.1077,
+              "ci95": [
+                0.0555,
+                0.1458
+              ],
+              "n": 2692
+            },
+            "shock_onset_cov": {
+              "val": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n": 95
+            },
+            "mean_width_mph": {
+              "val": 5.7296,
+              "ci95": [
+                5.6623,
+                5.7891
+              ],
+              "n": 30196
+            },
+            "L_eng_raw": {
+              "val": 1.0779,
+              "ci95": [
+                0.9893,
+                1.1936
+              ],
+              "n": 30196
+            },
+            "L_eng_net": {
+              "val": 1.0779,
+              "ci95": [
+                0.9893,
+                1.1936
+              ],
+              "n": 30196
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Asymmetric_PID": {
+            "n_blocks": 6,
+            "block_steps": 72,
+            "overall_cov": {
+              "val": 0.8953,
+              "ci95": [
+                0.8785,
+                0.9177
+              ],
+              "n": 30196
+            },
+            "free_flow_cov": {
+              "val": 0.9031,
+              "ci95": [
+                0.8822,
+                0.9296
+              ],
+              "n": 27507
+            },
+            "expost_transition_cov": {
+              "val": 0.8347,
+              "ci95": [
+                0.7571,
+                0.9164
+              ],
+              "n": 2541
+            },
+            "exante_highrisk_cov": {
+              "val": 0.8094,
+              "ci95": [
+                0.728,
+                0.9033
+              ],
+              "n": 2692
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.0732,
+              "ci95": [
+                0.0252,
+                0.1265
+              ],
+              "n": 2541
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0446,
+              "ci95": [
+                0.015,
+                0.0734
+              ],
+              "n": 2692
+            },
+            "shock_onset_cov": {
+              "val": 0.0211,
+              "ci95": [
+                0.0,
+                0.0667
+              ],
+              "n": 95
+            },
+            "mean_width_mph": {
+              "val": 8.0646,
+              "ci95": [
+                8.037,
+                8.1051
+              ],
+              "n": 30196
+            },
+            "L_eng_raw": {
+              "val": 0.9996,
+              "ci95": [
+                0.9392,
+                1.0767
+              ],
+              "n": 30196
+            },
+            "L_eng_net": {
+              "val": 0.9996,
+              "ci95": [
+                0.9392,
+                1.0767
+              ],
+              "n": 30196
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Asymmetric_CQR_PID": {
+            "n_blocks": 6,
+            "block_steps": 72,
+            "overall_cov": {
+              "val": 0.8615,
+              "ci95": [
+                0.7917,
+                0.9177
+              ],
+              "n": 30196
+            },
+            "free_flow_cov": {
+              "val": 0.8565,
+              "ci95": [
+                0.7838,
+                0.9171
+              ],
+              "n": 27507
+            },
+            "expost_transition_cov": {
+              "val": 0.9319,
+              "ci95": [
+                0.8799,
+                0.978
+              ],
+              "n": 2541
+            },
+            "exante_highrisk_cov": {
+              "val": 0.9238,
+              "ci95": [
+                0.8766,
+                0.9722
+              ],
+              "n": 2692
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.0677,
+              "ci95": [
+                0.022,
+                0.1198
+              ],
+              "n": 2541
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0323,
+              "ci95": [
+                0.0068,
+                0.0543
+              ],
+              "n": 2692
+            },
+            "shock_onset_cov": {
+              "val": 0.0211,
+              "ci95": [
+                0.0,
+                0.0667
+              ],
+              "n": 95
+            },
+            "mean_width_mph": {
+              "val": 10.1001,
+              "ci95": [
+                7.3987,
+                12.7551
+              ],
+              "n": 30196
+            },
+            "L_eng_raw": {
+              "val": 1.4197,
+              "ci95": [
+                1.2575,
+                1.589
+              ],
+              "n": 30196
+            },
+            "L_eng_net": {
+              "val": 1.4197,
+              "ci95": [
+                1.2575,
+                1.589
+              ],
+              "n": 30196
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Obs_Aware_BCRC": {
+            "n_blocks": 6,
+            "block_steps": 72,
+            "overall_cov": {
+              "val": 0.8614,
+              "ci95": [
+                0.7924,
+                0.9169
+              ],
+              "n": 30196
+            },
+            "free_flow_cov": {
+              "val": 0.8563,
+              "ci95": [
+                0.7845,
+                0.9154
+              ],
+              "n": 27507
+            },
+            "expost_transition_cov": {
+              "val": 0.9327,
+              "ci95": [
+                0.8813,
+                0.9783
+              ],
+              "n": 2541
+            },
+            "exante_highrisk_cov": {
+              "val": 0.9238,
+              "ci95": [
+                0.8766,
+                0.9722
+              ],
+              "n": 2692
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.0669,
+              "ci95": [
+                0.0216,
+                0.1184
+              ],
+              "n": 2541
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0323,
+              "ci95": [
+                0.0068,
+                0.0543
+              ],
+              "n": 2692
+            },
+            "shock_onset_cov": {
+              "val": 0.0211,
+              "ci95": [
+                0.0,
+                0.0667
+              ],
+              "n": 95
+            },
+            "mean_width_mph": {
+              "val": 10.1533,
+              "ci95": [
+                7.431,
+                12.8113
+              ],
+              "n": 30196
+            },
+            "L_eng_raw": {
+              "val": 1.422,
+              "ci95": [
+                1.2539,
+                1.5929
+              ],
+              "n": 30196
+            },
+            "L_eng_net": {
+              "val": 1.422,
+              "ci95": [
+                1.2539,
+                1.5929
+              ],
+              "n": 30196
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          }
+        },
+        "h12_60min": {
+          "Split_CP": {
+            "n_blocks": 6,
+            "block_steps": 72,
+            "overall_cov": {
+              "val": 0.8712,
+              "ci95": [
+                0.8524,
+                0.8867
+              ],
+              "n": 30183
+            },
+            "free_flow_cov": {
+              "val": 0.891,
+              "ci95": [
+                0.8757,
+                0.9061
+              ],
+              "n": 27521
+            },
+            "expost_transition_cov": {
+              "val": 0.6926,
+              "ci95": [
+                0.6127,
+                0.7886
+              ],
+              "n": 2531
+            },
+            "exante_highrisk_cov": {
+              "val": 0.6678,
+              "ci95": [
+                0.5792,
+                0.7829
+              ],
+              "n": 2652
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.2525,
+              "ci95": [
+                0.1966,
+                0.2942
+              ],
+              "n": 2531
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.2002,
+              "ci95": [
+                0.1643,
+                0.2462
+              ],
+              "n": 2652
+            },
+            "shock_onset_cov": {
+              "val": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n": 136
+            },
+            "mean_width_mph": {
+              "val": 5.7399,
+              "ci95": [
+                5.7399,
+                5.7399
+              ],
+              "n": 30183
+            },
+            "L_eng_raw": {
+              "val": 1.2167,
+              "ci95": [
+                1.0794,
+                1.3589
+              ],
+              "n": 30183
+            },
+            "L_eng_net": {
+              "val": 1.2167,
+              "ci95": [
+                1.0794,
+                1.3589
+              ],
+              "n": 30183
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "CQR": {
+            "n_blocks": 6,
+            "block_steps": 72,
+            "overall_cov": {
+              "val": 0.7219,
+              "ci95": [
+                0.6702,
+                0.7727
+              ],
+              "n": 30183
+            },
+            "free_flow_cov": {
+              "val": 0.7051,
+              "ci95": [
+                0.6498,
+                0.7576
+              ],
+              "n": 27521
+            },
+            "expost_transition_cov": {
+              "val": 0.9107,
+              "ci95": [
+                0.8383,
+                0.9674
+              ],
+              "n": 2531
+            },
+            "exante_highrisk_cov": {
+              "val": 0.9167,
+              "ci95": [
+                0.8651,
+                0.9653
+              ],
+              "n": 2652
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.0893,
+              "ci95": [
+                0.0326,
+                0.1617
+              ],
+              "n": 2531
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.037,
+              "ci95": [
+                0.0148,
+                0.0553
+              ],
+              "n": 2652
+            },
+            "shock_onset_cov": {
+              "val": 0.0515,
+              "ci95": [
+                0.0,
+                0.1852
+              ],
+              "n": 136
+            },
+            "mean_width_mph": {
+              "val": 14.3866,
+              "ci95": [
+                8.5327,
+                20.2624
+              ],
+              "n": 30183
+            },
+            "L_eng_raw": {
+              "val": 1.8749,
+              "ci95": [
+                1.5538,
+                2.2156
+              ],
+              "n": 30183
+            },
+            "L_eng_net": {
+              "val": 1.8749,
+              "ci95": [
+                1.5538,
+                2.2156
+              ],
+              "n": 30183
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Conformal_PID": {
+            "n_blocks": 6,
+            "block_steps": 72,
+            "overall_cov": {
+              "val": 0.8845,
+              "ci95": [
+                0.8668,
+                0.8996
+              ],
+              "n": 30183
+            },
+            "free_flow_cov": {
+              "val": 0.8974,
+              "ci95": [
+                0.8874,
+                0.9081
+              ],
+              "n": 27521
+            },
+            "expost_transition_cov": {
+              "val": 0.7768,
+              "ci95": [
+                0.683,
+                0.8784
+              ],
+              "n": 2531
+            },
+            "exante_highrisk_cov": {
+              "val": 0.7511,
+              "ci95": [
+                0.6465,
+                0.8666
+              ],
+              "n": 2652
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.1762,
+              "ci95": [
+                0.1077,
+                0.2351
+              ],
+              "n": 2531
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.1267,
+              "ci95": [
+                0.0876,
+                0.1667
+              ],
+              "n": 2652
+            },
+            "shock_onset_cov": {
+              "val": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n": 136
+            },
+            "mean_width_mph": {
+              "val": 6.1991,
+              "ci95": [
+                6.0447,
+                6.3458
+              ],
+              "n": 30183
+            },
+            "L_eng_raw": {
+              "val": 1.1831,
+              "ci95": [
+                1.0315,
+                1.3369
+              ],
+              "n": 30183
+            },
+            "L_eng_net": {
+              "val": 1.1831,
+              "ci95": [
+                1.0315,
+                1.3369
+              ],
+              "n": 30183
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Asymmetric_PID": {
+            "n_blocks": 6,
+            "block_steps": 72,
+            "overall_cov": {
+              "val": 0.9018,
+              "ci95": [
+                0.8825,
+                0.9236
+              ],
+              "n": 30183
+            },
+            "free_flow_cov": {
+              "val": 0.9084,
+              "ci95": [
+                0.8913,
+                0.9333
+              ],
+              "n": 27521
+            },
+            "expost_transition_cov": {
+              "val": 0.8479,
+              "ci95": [
+                0.7638,
+                0.9447
+              ],
+              "n": 2531
+            },
+            "exante_highrisk_cov": {
+              "val": 0.8205,
+              "ci95": [
+                0.7279,
+                0.9319
+              ],
+              "n": 2652
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.077,
+              "ci95": [
+                0.0209,
+                0.1335
+              ],
+              "n": 2531
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0287,
+              "ci95": [
+                0.0072,
+                0.0492
+              ],
+              "n": 2652
+            },
+            "shock_onset_cov": {
+              "val": 0.0147,
+              "ci95": [
+                0.0,
+                0.0741
+              ],
+              "n": 136
+            },
+            "mean_width_mph": {
+              "val": 9.8306,
+              "ci95": [
+                9.7492,
+                9.9209
+              ],
+              "n": 30183
+            },
+            "L_eng_raw": {
+              "val": 1.0677,
+              "ci95": [
+                0.984,
+                1.1565
+              ],
+              "n": 30183
+            },
+            "L_eng_net": {
+              "val": 1.0677,
+              "ci95": [
+                0.984,
+                1.1565
+              ],
+              "n": 30183
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Asymmetric_CQR_PID": {
+            "n_blocks": 6,
+            "block_steps": 72,
+            "overall_cov": {
+              "val": 0.8437,
+              "ci95": [
+                0.7288,
+                0.9303
+              ],
+              "n": 30183
+            },
+            "free_flow_cov": {
+              "val": 0.8399,
+              "ci95": [
+                0.7239,
+                0.9277
+              ],
+              "n": 27521
+            },
+            "expost_transition_cov": {
+              "val": 0.8965,
+              "ci95": [
+                0.7925,
+                0.9734
+              ],
+              "n": 2531
+            },
+            "exante_highrisk_cov": {
+              "val": 0.9054,
+              "ci95": [
+                0.8204,
+                0.9743
+              ],
+              "n": 2652
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.1035,
+              "ci95": [
+                0.0266,
+                0.2075
+              ],
+              "n": 2531
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0509,
+              "ci95": [
+                0.0095,
+                0.0973
+              ],
+              "n": 2652
+            },
+            "shock_onset_cov": {
+              "val": 0.0515,
+              "ci95": [
+                0.0,
+                0.2222
+              ],
+              "n": 136
+            },
+            "mean_width_mph": {
+              "val": 14.6512,
+              "ci95": [
+                8.5376,
+                20.7826
+              ],
+              "n": 30183
+            },
+            "L_eng_raw": {
+              "val": 1.9304,
+              "ci95": [
+                1.4752,
+                2.3316
+              ],
+              "n": 30183
+            },
+            "L_eng_net": {
+              "val": 1.9304,
+              "ci95": [
+                1.4752,
+                2.3316
+              ],
+              "n": 30183
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Obs_Aware_BCRC": {
+            "n_blocks": 6,
+            "block_steps": 72,
+            "overall_cov": {
+              "val": 0.8433,
+              "ci95": [
+                0.729,
+                0.9298
+              ],
+              "n": 30183
+            },
+            "free_flow_cov": {
+              "val": 0.8395,
+              "ci95": [
+                0.7241,
+                0.927
+              ],
+              "n": 27521
+            },
+            "expost_transition_cov": {
+              "val": 0.8965,
+              "ci95": [
+                0.7925,
+                0.9734
+              ],
+              "n": 2531
+            },
+            "exante_highrisk_cov": {
+              "val": 0.9061,
+              "ci95": [
+                0.8211,
+                0.9747
+              ],
+              "n": 2652
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.1035,
+              "ci95": [
+                0.0266,
+                0.2075
+              ],
+              "n": 2531
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0509,
+              "ci95": [
+                0.0095,
+                0.0973
+              ],
+              "n": 2652
+            },
+            "shock_onset_cov": {
+              "val": 0.0515,
+              "ci95": [
+                0.0,
+                0.2222
+              ],
+              "n": 136
+            },
+            "mean_width_mph": {
+              "val": 14.6873,
+              "ci95": [
+                8.5767,
+                20.8158
+              ],
+              "n": 30183
+            },
+            "L_eng_raw": {
+              "val": 1.934,
+              "ci95": [
+                1.478,
+                2.3347
+              ],
+              "n": 30183
+            },
+            "L_eng_net": {
+              "val": 1.934,
+              "ci95": [
+                1.478,
+                2.3347
+              ],
+              "n": 30183
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          }
+        }
+      }
+    },
+    "METR-LA": {
+      "val_mae_mph": 3.8696,
+      "horizons": {
+        "h6_30min": {
+          "Split_CP": {
+            "n_blocks": 24,
+            "block_steps": 288,
+            "overall_cov": {
+              "val": 0.8809,
+              "ci95": [
+                0.87,
+                0.8923
+              ],
+              "n": 1240078
+            },
+            "free_flow_cov": {
+              "val": 0.9526,
+              "ci95": [
+                0.9483,
+                0.9571
+              ],
+              "n": 958900
+            },
+            "expost_transition_cov": {
+              "val": 0.6547,
+              "ci95": [
+                0.6451,
+                0.6638
+              ],
+              "n": 212735
+            },
+            "exante_highrisk_cov": {
+              "val": 0.6436,
+              "ci95": [
+                0.6339,
+                0.6534
+              ],
+              "n": 258708
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.2609,
+              "ci95": [
+                0.2527,
+                0.2702
+              ],
+              "n": 212735
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.1548,
+              "ci95": [
+                0.1482,
+                0.1625
+              ],
+              "n": 258708
+            },
+            "shock_onset_cov": {
+              "val": 0.0025,
+              "ci95": [
+                0.0018,
+                0.0033
+              ],
+              "n": 19686
+            },
+            "mean_width_mph": {
+              "val": 16.0369,
+              "ci95": [
+                16.0369,
+                16.0369
+              ],
+              "n": 1240078
+            },
+            "L_eng_raw": {
+              "val": 1.2859,
+              "ci95": [
+                1.2167,
+                1.3552
+              ],
+              "n": 1240078
+            },
+            "L_eng_net": {
+              "val": 1.2859,
+              "ci95": [
+                1.2167,
+                1.3552
+              ],
+              "n": 1240078
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "CQR": {
+            "n_blocks": 24,
+            "block_steps": 288,
+            "overall_cov": {
+              "val": 0.9001,
+              "ci95": [
+                0.8962,
+                0.9034
+              ],
+              "n": 1240078
+            },
+            "free_flow_cov": {
+              "val": 0.9271,
+              "ci95": [
+                0.9207,
+                0.9326
+              ],
+              "n": 958900
+            },
+            "expost_transition_cov": {
+              "val": 0.8189,
+              "ci95": [
+                0.8115,
+                0.8254
+              ],
+              "n": 212735
+            },
+            "exante_highrisk_cov": {
+              "val": 0.874,
+              "ci95": [
+                0.8689,
+                0.8789
+              ],
+              "n": 258708
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.1811,
+              "ci95": [
+                0.1746,
+                0.1884
+              ],
+              "n": 212735
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0625,
+              "ci95": [
+                0.0598,
+                0.0651
+              ],
+              "n": 258708
+            },
+            "shock_onset_cov": {
+              "val": 0.0073,
+              "ci95": [
+                0.006,
+                0.0086
+              ],
+              "n": 19686
+            },
+            "mean_width_mph": {
+              "val": 18.8265,
+              "ci95": [
+                17.9736,
+                19.6642
+              ],
+              "n": 1240078
+            },
+            "L_eng_raw": {
+              "val": 1.1671,
+              "ci95": [
+                1.1111,
+                1.2231
+              ],
+              "n": 1240078
+            },
+            "L_eng_net": {
+              "val": 1.1671,
+              "ci95": [
+                1.1111,
+                1.2231
+              ],
+              "n": 1240078
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Conformal_PID": {
+            "n_blocks": 24,
+            "block_steps": 288,
+            "overall_cov": {
+              "val": 0.8977,
+              "ci95": [
+                0.8919,
+                0.904
+              ],
+              "n": 1240078
+            },
+            "free_flow_cov": {
+              "val": 0.9424,
+              "ci95": [
+                0.9396,
+                0.9452
+              ],
+              "n": 958900
+            },
+            "expost_transition_cov": {
+              "val": 0.7541,
+              "ci95": [
+                0.7408,
+                0.7668
+              ],
+              "n": 212735
+            },
+            "exante_highrisk_cov": {
+              "val": 0.7682,
+              "ci95": [
+                0.7553,
+                0.7809
+              ],
+              "n": 258708
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.2018,
+              "ci95": [
+                0.1901,
+                0.2141
+              ],
+              "n": 212735
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0907,
+              "ci95": [
+                0.0847,
+                0.0963
+              ],
+              "n": 258708
+            },
+            "shock_onset_cov": {
+              "val": 0.0347,
+              "ci95": [
+                0.0276,
+                0.0423
+              ],
+              "n": 19686
+            },
+            "mean_width_mph": {
+              "val": 19.2516,
+              "ci95": [
+                18.5098,
+                19.987
+              ],
+              "n": 1240078
+            },
+            "L_eng_raw": {
+              "val": 1.2869,
+              "ci95": [
+                1.2361,
+                1.3356
+              ],
+              "n": 1240078
+            },
+            "L_eng_net": {
+              "val": 1.2869,
+              "ci95": [
+                1.2361,
+                1.3356
+              ],
+              "n": 1240078
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Asymmetric_PID": {
+            "n_blocks": 24,
+            "block_steps": 288,
+            "overall_cov": {
+              "val": 0.8986,
+              "ci95": [
+                0.8939,
+                0.9033
+              ],
+              "n": 1240078
+            },
+            "free_flow_cov": {
+              "val": 0.9092,
+              "ci95": [
+                0.9056,
+                0.9127
+              ],
+              "n": 958900
+            },
+            "expost_transition_cov": {
+              "val": 0.8546,
+              "ci95": [
+                0.8468,
+                0.8633
+              ],
+              "n": 212735
+            },
+            "exante_highrisk_cov": {
+              "val": 0.7356,
+              "ci95": [
+                0.7251,
+                0.746
+              ],
+              "n": 258708
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.0217,
+              "ci95": [
+                0.0191,
+                0.0244
+              ],
+              "n": 212735
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0049,
+              "ci95": [
+                0.0041,
+                0.0057
+              ],
+              "n": 258708
+            },
+            "shock_onset_cov": {
+              "val": 0.6431,
+              "ci95": [
+                0.6148,
+                0.6702
+              ],
+              "n": 19686
+            },
+            "mean_width_mph": {
+              "val": 34.2087,
+              "ci95": [
+                33.5475,
+                34.8941
+              ],
+              "n": 1240078
+            },
+            "L_eng_raw": {
+              "val": 1.2517,
+              "ci95": [
+                1.2235,
+                1.2802
+              ],
+              "n": 1240078
+            },
+            "L_eng_net": {
+              "val": 1.2517,
+              "ci95": [
+                1.2235,
+                1.2802
+              ],
+              "n": 1240078
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Asymmetric_CQR_PID": {
+            "n_blocks": 24,
+            "block_steps": 288,
+            "overall_cov": {
+              "val": 0.9038,
+              "ci95": [
+                0.8979,
+                0.9087
+              ],
+              "n": 1240078
+            },
+            "free_flow_cov": {
+              "val": 0.8886,
+              "ci95": [
+                0.8808,
+                0.8956
+              ],
+              "n": 958900
+            },
+            "expost_transition_cov": {
+              "val": 0.9689,
+              "ci95": [
+                0.9662,
+                0.9716
+              ],
+              "n": 212735
+            },
+            "exante_highrisk_cov": {
+              "val": 0.8917,
+              "ci95": [
+                0.8853,
+                0.8983
+              ],
+              "n": 258708
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.0241,
+              "ci95": [
+                0.0218,
+                0.0264
+              ],
+              "n": 212735
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0045,
+              "ci95": [
+                0.0038,
+                0.0052
+              ],
+              "n": 258708
+            },
+            "shock_onset_cov": {
+              "val": 0.5818,
+              "ci95": [
+                0.5523,
+                0.609
+              ],
+              "n": 19686
+            },
+            "mean_width_mph": {
+              "val": 34.4314,
+              "ci95": [
+                33.4114,
+                35.4595
+              ],
+              "n": 1240078
+            },
+            "L_eng_raw": {
+              "val": 1.261,
+              "ci95": [
+                1.2245,
+                1.2982
+              ],
+              "n": 1240078
+            },
+            "L_eng_net": {
+              "val": 1.261,
+              "ci95": [
+                1.2245,
+                1.2982
+              ],
+              "n": 1240078
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Obs_Aware_BCRC": {
+            "n_blocks": 24,
+            "block_steps": 288,
+            "overall_cov": {
+              "val": 0.9036,
+              "ci95": [
+                0.8977,
+                0.9085
+              ],
+              "n": 1240078
+            },
+            "free_flow_cov": {
+              "val": 0.8886,
+              "ci95": [
+                0.8808,
+                0.8956
+              ],
+              "n": 958900
+            },
+            "expost_transition_cov": {
+              "val": 0.9688,
+              "ci95": [
+                0.9661,
+                0.9715
+              ],
+              "n": 212735
+            },
+            "exante_highrisk_cov": {
+              "val": 0.8916,
+              "ci95": [
+                0.8853,
+                0.8983
+              ],
+              "n": 258708
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.0242,
+              "ci95": [
+                0.0219,
+                0.0266
+              ],
+              "n": 212735
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0045,
+              "ci95": [
+                0.0038,
+                0.0053
+              ],
+              "n": 258708
+            },
+            "shock_onset_cov": {
+              "val": 0.5694,
+              "ci95": [
+                0.5418,
+                0.5951
+              ],
+              "n": 19686
+            },
+            "mean_width_mph": {
+              "val": 32.716,
+              "ci95": [
+                31.9358,
+                33.5353
+              ],
+              "n": 1240078
+            },
+            "L_eng_raw": {
+              "val": 1.2096,
+              "ci95": [
+                1.1796,
+                1.2394
+              ],
+              "n": 1240078
+            },
+            "L_eng_net": {
+              "val": 1.2096,
+              "ci95": [
+                1.1796,
+                1.2394
+              ],
+              "n": 1240078
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          }
+        },
+        "h12_60min": {
+          "Split_CP": {
+            "n_blocks": 24,
+            "block_steps": 288,
+            "overall_cov": {
+              "val": 0.8778,
+              "ci95": [
+                0.8654,
+                0.8909
+              ],
+              "n": 1240051
+            },
+            "free_flow_cov": {
+              "val": 0.9499,
+              "ci95": [
+                0.9431,
+                0.9569
+              ],
+              "n": 959204
+            },
+            "expost_transition_cov": {
+              "val": 0.6753,
+              "ci95": [
+                0.6638,
+                0.6853
+              ],
+              "n": 212565
+            },
+            "exante_highrisk_cov": {
+              "val": 0.6282,
+              "ci95": [
+                0.6167,
+                0.6403
+              ],
+              "n": 251854
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.2595,
+              "ci95": [
+                0.2494,
+                0.272
+              ],
+              "n": 212565
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.1335,
+              "ci95": [
+                0.1267,
+                0.1406
+              ],
+              "n": 251854
+            },
+            "shock_onset_cov": {
+              "val": 0.0031,
+              "ci95": [
+                0.0025,
+                0.0038
+              ],
+              "n": 33985
+            },
+            "mean_width_mph": {
+              "val": 21.2044,
+              "ci95": [
+                21.2044,
+                21.2044
+              ],
+              "n": 1240051
+            },
+            "L_eng_raw": {
+              "val": 1.2853,
+              "ci95": [
+                1.209,
+                1.363
+              ],
+              "n": 1240051
+            },
+            "L_eng_net": {
+              "val": 1.2853,
+              "ci95": [
+                1.209,
+                1.363
+              ],
+              "n": 1240051
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "CQR": {
+            "n_blocks": 24,
+            "block_steps": 288,
+            "overall_cov": {
+              "val": 0.8988,
+              "ci95": [
+                0.8955,
+                0.9018
+              ],
+              "n": 1240051
+            },
+            "free_flow_cov": {
+              "val": 0.9362,
+              "ci95": [
+                0.9305,
+                0.9413
+              ],
+              "n": 959204
+            },
+            "expost_transition_cov": {
+              "val": 0.8107,
+              "ci95": [
+                0.8005,
+                0.8213
+              ],
+              "n": 212565
+            },
+            "exante_highrisk_cov": {
+              "val": 0.8685,
+              "ci95": [
+                0.8616,
+                0.8749
+              ],
+              "n": 251854
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.1893,
+              "ci95": [
+                0.1787,
+                0.1995
+              ],
+              "n": 212565
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0622,
+              "ci95": [
+                0.0586,
+                0.0657
+              ],
+              "n": 251854
+            },
+            "shock_onset_cov": {
+              "val": 0.0522,
+              "ci95": [
+                0.0442,
+                0.0608
+              ],
+              "n": 33985
+            },
+            "mean_width_mph": {
+              "val": 23.7326,
+              "ci95": [
+                22.8439,
+                24.5926
+              ],
+              "n": 1240051
+            },
+            "L_eng_raw": {
+              "val": 1.1864,
+              "ci95": [
+                1.1218,
+                1.2471
+              ],
+              "n": 1240051
+            },
+            "L_eng_net": {
+              "val": 1.1864,
+              "ci95": [
+                1.1218,
+                1.2471
+              ],
+              "n": 1240051
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Conformal_PID": {
+            "n_blocks": 24,
+            "block_steps": 288,
+            "overall_cov": {
+              "val": 0.8965,
+              "ci95": [
+                0.8893,
+                0.9042
+              ],
+              "n": 1240051
+            },
+            "free_flow_cov": {
+              "val": 0.9415,
+              "ci95": [
+                0.9375,
+                0.9455
+              ],
+              "n": 959204
+            },
+            "expost_transition_cov": {
+              "val": 0.7718,
+              "ci95": [
+                0.7559,
+                0.7869
+              ],
+              "n": 212565
+            },
+            "exante_highrisk_cov": {
+              "val": 0.7796,
+              "ci95": [
+                0.7614,
+                0.797
+              ],
+              "n": 251854
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.2037,
+              "ci95": [
+                0.1899,
+                0.2192
+              ],
+              "n": 212565
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0673,
+              "ci95": [
+                0.0607,
+                0.0742
+              ],
+              "n": 251854
+            },
+            "shock_onset_cov": {
+              "val": 0.0927,
+              "ci95": [
+                0.0753,
+                0.1106
+              ],
+              "n": 33985
+            },
+            "mean_width_mph": {
+              "val": 28.1284,
+              "ci95": [
+                26.9309,
+                29.378
+              ],
+              "n": 1240051
+            },
+            "L_eng_raw": {
+              "val": 1.3606,
+              "ci95": [
+                1.3026,
+                1.416
+              ],
+              "n": 1240051
+            },
+            "L_eng_net": {
+              "val": 1.3606,
+              "ci95": [
+                1.3026,
+                1.416
+              ],
+              "n": 1240051
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Asymmetric_PID": {
+            "n_blocks": 24,
+            "block_steps": 288,
+            "overall_cov": {
+              "val": 0.8979,
+              "ci95": [
+                0.8923,
+                0.9038
+              ],
+              "n": 1240051
+            },
+            "free_flow_cov": {
+              "val": 0.9017,
+              "ci95": [
+                0.8964,
+                0.9073
+              ],
+              "n": 959204
+            },
+            "expost_transition_cov": {
+              "val": 0.8832,
+              "ci95": [
+                0.8758,
+                0.8914
+              ],
+              "n": 212565
+            },
+            "exante_highrisk_cov": {
+              "val": 0.6962,
+              "ci95": [
+                0.6821,
+                0.7106
+              ],
+              "n": 251854
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.0158,
+              "ci95": [
+                0.0129,
+                0.019
+              ],
+              "n": 212565
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.003,
+              "ci95": [
+                0.0024,
+                0.0036
+              ],
+              "n": 251854
+            },
+            "shock_onset_cov": {
+              "val": 0.7746,
+              "ci95": [
+                0.7513,
+                0.7984
+              ],
+              "n": 33985
+            },
+            "mean_width_mph": {
+              "val": 41.5375,
+              "ci95": [
+                40.5384,
+                42.5774
+              ],
+              "n": 1240051
+            },
+            "L_eng_raw": {
+              "val": 1.1602,
+              "ci95": [
+                1.1301,
+                1.1905
+              ],
+              "n": 1240051
+            },
+            "L_eng_net": {
+              "val": 1.1602,
+              "ci95": [
+                1.1301,
+                1.1905
+              ],
+              "n": 1240051
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Asymmetric_CQR_PID": {
+            "n_blocks": 24,
+            "block_steps": 288,
+            "overall_cov": {
+              "val": 0.9045,
+              "ci95": [
+                0.8976,
+                0.9103
+              ],
+              "n": 1240051
+            },
+            "free_flow_cov": {
+              "val": 0.8886,
+              "ci95": [
+                0.8799,
+                0.8966
+              ],
+              "n": 959204
+            },
+            "expost_transition_cov": {
+              "val": 0.9788,
+              "ci95": [
+                0.9749,
+                0.9826
+              ],
+              "n": 212565
+            },
+            "exante_highrisk_cov": {
+              "val": 0.8674,
+              "ci95": [
+                0.8599,
+                0.8754
+              ],
+              "n": 251854
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.0172,
+              "ci95": [
+                0.0141,
+                0.0205
+              ],
+              "n": 212565
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0035,
+              "ci95": [
+                0.0028,
+                0.0042
+              ],
+              "n": 251854
+            },
+            "shock_onset_cov": {
+              "val": 0.75,
+              "ci95": [
+                0.7237,
+                0.7765
+              ],
+              "n": 33985
+            },
+            "mean_width_mph": {
+              "val": 40.0858,
+              "ci95": [
+                38.8548,
+                41.3773
+              ],
+              "n": 1240051
+            },
+            "L_eng_raw": {
+              "val": 1.1263,
+              "ci95": [
+                1.0936,
+                1.1582
+              ],
+              "n": 1240051
+            },
+            "L_eng_net": {
+              "val": 1.1263,
+              "ci95": [
+                1.0936,
+                1.1582
+              ],
+              "n": 1240051
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          },
+          "Obs_Aware_BCRC": {
+            "n_blocks": 24,
+            "block_steps": 288,
+            "overall_cov": {
+              "val": 0.904,
+              "ci95": [
+                0.8971,
+                0.9098
+              ],
+              "n": 1240051
+            },
+            "free_flow_cov": {
+              "val": 0.8886,
+              "ci95": [
+                0.8799,
+                0.8966
+              ],
+              "n": 959204
+            },
+            "expost_transition_cov": {
+              "val": 0.9787,
+              "ci95": [
+                0.9748,
+                0.9825
+              ],
+              "n": 212565
+            },
+            "exante_highrisk_cov": {
+              "val": 0.8673,
+              "ci95": [
+                0.8598,
+                0.8754
+              ],
+              "n": 251854
+            },
+            "downside_miss_rate_expost_trans": {
+              "val": 0.0173,
+              "ci95": [
+                0.0142,
+                0.0207
+              ],
+              "n": 212565
+            },
+            "downside_miss_rate_exante_highrisk": {
+              "val": 0.0035,
+              "ci95": [
+                0.0028,
+                0.0042
+              ],
+              "n": 251854
+            },
+            "shock_onset_cov": {
+              "val": 0.7316,
+              "ci95": [
+                0.7051,
+                0.7567
+              ],
+              "n": 33985
+            },
+            "mean_width_mph": {
+              "val": 38.1986,
+              "ci95": [
+                37.1739,
+                39.3041
+              ],
+              "n": 1240051
+            },
+            "L_eng_raw": {
+              "val": 1.0872,
+              "ci95": [
+                1.0597,
+                1.1146
+              ],
+              "n": 1240051
+            },
+            "L_eng_net": {
+              "val": 1.0872,
+              "ci95": [
+                1.0597,
+                1.1146
+              ],
+              "n": 1240051
+            },
+            "human_budget_util": 0.0,
+            "review_roi": 0.0,
+            "ci_self_consistency_pass": true,
+            "ci_violations": []
+          }
+        }
+      }
+    }
+  },
+  "edge_latency_benchmark": {
+    "CQR": {
+      "num_stations": 325,
+      "mean_ms_per_step_cpu": 0.0002,
+      "p95_ms_per_step_cpu": 0.0007,
+      "ms_per_station_cpu": 1e-06,
+      "peak_ram_mb": 0.496
+    },
+    "Asymmetric_CQR_PID": {
+      "num_stations": 325,
+      "mean_ms_per_step_cpu": 0.2554,
+      "p95_ms_per_step_cpu": 0.2701,
+      "ms_per_station_cpu": 0.000786,
+      "peak_ram_mb": 1.033
+    },
+    "CPTC": {
+      "num_stations": 325,
+      "mean_ms_per_step_cpu": 0.1587,
+      "p95_ms_per_step_cpu": 0.1735,
+      "ms_per_station_cpu": 0.000488,
+      "peak_ram_mb": 1.264
+    },
+    "CONTINA": {
+      "num_stations": 325,
+      "mean_ms_per_step_cpu": 0.1011,
+      "p95_ms_per_step_cpu": 0.123,
+      "ms_per_station_cpu": 0.000311,
+      "peak_ram_mb": 1.26
+    },
+    "Obs_Aware_BCRC": {
+      "num_stations": 325,
+      "mean_ms_per_step_cpu": 0.5434,
+      "p95_ms_per_step_cpu": 0.5715,
+      "ms_per_station_cpu": 0.001672,
+      "peak_ram_mb": 1.527
+    }
+  }
+}

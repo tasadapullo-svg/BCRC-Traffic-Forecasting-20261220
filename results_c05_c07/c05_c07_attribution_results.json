@@ -1,0 +1,204 @@
+{
+  "horizon_steps": 12,
+  "horizon_min": 60,
+  "datasets": {
+    "Tennessee_I24_W": {
+      "Split_CP": {
+        "overall_cov": 0.8985852963588775,
+        "transition_cov": 0.8411694982220467,
+        "shock_onset_cov": 0.0,
+        "eff_width_mph": 12.181395530700684,
+        "op_loss_10to1": 0.01995403878390789,
+        "abstention_rate": 0.0
+      },
+      "Conformal_PID": {
+        "overall_cov": 0.889871782129013,
+        "transition_cov": 0.8293164757013038,
+        "shock_onset_cov": 0.04411764705882353,
+        "eff_width_mph": 13.983439445495605,
+        "op_loss_10to1": 0.020990144461393356,
+        "abstention_rate": 0.0
+      },
+      "KW_BCRC_Full": {
+        "overall_cov": 0.8747895405971893,
+        "transition_cov": 0.9105211406096362,
+        "shock_onset_cov": 0.046153846153846156,
+        "eff_width_mph": 12.440332412719727,
+        "op_loss_10to1": 0.017372814938426018,
+        "abstention_rate": 0.03578173143822681
+      },
+      "Abl_No_WaveFF": {
+        "overall_cov": 0.8747594832325454,
+        "transition_cov": 0.9101234567901234,
+        "shock_onset_cov": 0.05263157894736842,
+        "eff_width_mph": 12.444921493530273,
+        "op_loss_10to1": 0.017401278018951416,
+        "abstention_rate": 0.03574860020541364
+      },
+      "Abl_Single_Interval": {
+        "overall_cov": 0.8748239013160155,
+        "transition_cov": 0.9110127826941986,
+        "shock_onset_cov": 0.046153846153846156,
+        "eff_width_mph": 12.541387557983398,
+        "op_loss_10to1": 0.01736980304121971,
+        "abstention_rate": 0.03578173143822681
+      },
+      "Abl_Symmetric_Loss": {
+        "overall_cov": 0.8851664776827132,
+        "transition_cov": 0.8259587020648967,
+        "shock_onset_cov": 0.07692307692307693,
+        "eff_width_mph": 19.881662368774414,
+        "op_loss_10to1": 0.02161361277103424,
+        "abstention_rate": 0.03578173143822681
+      },
+      "Abl_No_Abstention": {
+        "overall_cov": 0.8748964648974589,
+        "transition_cov": 0.9158435401027262,
+        "shock_onset_cov": 0.051470588235294115,
+        "eff_width_mph": 12.629526138305664,
+        "op_loss_10to1": 0.016442129388451576,
+        "abstention_rate": 0.0
+      },
+      "CF_Spatial_Reversal": {
+        "overall_cov": 0.8733701276302173,
+        "transition_cov": 0.908997955010225,
+        "shock_onset_cov": 0.046153846153846156,
+        "eff_width_mph": 12.304070472717285,
+        "op_loss_10to1": 0.017532899975776672,
+        "abstention_rate": 0.039525560746115365
+      }
+    },
+    "METR-LA": {
+      "Split_CP": {
+        "overall_cov": 0.9020707130951728,
+        "transition_cov": 0.6574998389901462,
+        "shock_onset_cov": 0.20171897382471676,
+        "eff_width_mph": 17.008708953857422,
+        "op_loss_10to1": 0.058014724403619766,
+        "abstention_rate": 0.0
+      },
+      "Conformal_PID": {
+        "overall_cov": 0.8952424858873632,
+        "transition_cov": 0.7250595736459071,
+        "shock_onset_cov": 0.27308243260841253,
+        "eff_width_mph": 19.249372482299805,
+        "op_loss_10to1": 0.04784712195396423,
+        "abstention_rate": 0.0
+      },
+      "KW_BCRC_Full": {
+        "overall_cov": 0.9462910952679787,
+        "transition_cov": 0.8745624899036132,
+        "shock_onset_cov": 0.46746666666666664,
+        "eff_width_mph": 29.383712768554688,
+        "op_loss_10to1": 0.021471988409757614,
+        "abstention_rate": 0.059880780055644574
+      },
+      "Abl_No_WaveFF": {
+        "overall_cov": 0.9454381260108025,
+        "transition_cov": 0.8729559406747434,
+        "shock_onset_cov": 0.46253640455387873,
+        "eff_width_mph": 30.0779972076416,
+        "op_loss_10to1": 0.021818997338414192,
+        "abstention_rate": 0.06110586331294752
+      },
+      "Abl_Single_Interval": {
+        "overall_cov": 0.9480503002307885,
+        "transition_cov": 0.8880243390232082,
+        "shock_onset_cov": 0.46826666666666666,
+        "eff_width_mph": 29.905487060546875,
+        "op_loss_10to1": 0.02112380415201187,
+        "abstention_rate": 0.059880780055644574
+      },
+      "Abl_Symmetric_Loss": {
+        "overall_cov": 0.9077154683154498,
+        "transition_cov": 0.7245974907113241,
+        "shock_onset_cov": 0.08773333333333333,
+        "eff_width_mph": 20.823915481567383,
+        "op_loss_10to1": 0.04196956753730774,
+        "abstention_rate": 0.059880780055644574
+      },
+      "Abl_No_Abstention": {
+        "overall_cov": 0.9456546619253795,
+        "transition_cov": 0.8966746098194542,
+        "shock_onset_cov": 0.4684203672353171,
+        "eff_width_mph": 30.568132400512695,
+        "op_loss_10to1": 0.01961158961057663,
+        "abstention_rate": 0.0
+      },
+      "CF_Spatial_Reversal": {
+        "overall_cov": 0.945989564456237,
+        "transition_cov": 0.8778319697923223,
+        "shock_onset_cov": 0.4657120336311088,
+        "eff_width_mph": 29.62160873413086,
+        "op_loss_10to1": 0.02179316058754921,
+        "abstention_rate": 0.057130790533330325
+      }
+    },
+    "PEMS-BAY": {
+      "Split_CP": {
+        "overall_cov": 0.851512138052062,
+        "transition_cov": 0.36529208255457907,
+        "shock_onset_cov": 0.17012901815001094,
+        "eff_width_mph": 6.859336853027344,
+        "op_loss_10to1": 0.06164375692605972,
+        "abstention_rate": 0.0
+      },
+      "Conformal_PID": {
+        "overall_cov": 0.891638880764356,
+        "transition_cov": 0.5487334473297013,
+        "shock_onset_cov": 0.22610977476492455,
+        "eff_width_mph": 10.584396362304688,
+        "op_loss_10to1": 0.04454217478632927,
+        "abstention_rate": 0.0
+      },
+      "KW_BCRC_Full": {
+        "overall_cov": 0.9333879758153794,
+        "transition_cov": 0.621025406967899,
+        "shock_onset_cov": 0.2552125800815376,
+        "eff_width_mph": 15.220343589782715,
+        "op_loss_10to1": 0.023814423009753227,
+        "abstention_rate": 0.08409866432680121
+      },
+      "Abl_No_WaveFF": {
+        "overall_cov": 0.9326927768737762,
+        "transition_cov": 0.6156639586687133,
+        "shock_onset_cov": 0.2678415061295972,
+        "eff_width_mph": 15.99038314819336,
+        "op_loss_10to1": 0.024588609114289284,
+        "abstention_rate": 0.08089889831334698
+      },
+      "Abl_Single_Interval": {
+        "overall_cov": 0.9343161883675382,
+        "transition_cov": 0.6362391602008215,
+        "shock_onset_cov": 0.2594059405940594,
+        "eff_width_mph": 15.607975006103516,
+        "op_loss_10to1": 0.02352336049079895,
+        "abstention_rate": 0.08409866432680121
+      },
+      "Abl_Symmetric_Loss": {
+        "overall_cov": 0.9126990547560249,
+        "transition_cov": 0.46710025863380494,
+        "shock_onset_cov": 0.011648223645894,
+        "eff_width_mph": 12.036625862121582,
+        "op_loss_10to1": 0.03267631307244301,
+        "abstention_rate": 0.08409866432680121
+      },
+      "Abl_No_Abstention": {
+        "overall_cov": 0.9323310909622696,
+        "transition_cov": 0.7750228655505627,
+        "shock_onset_cov": 0.2827465558714192,
+        "eff_width_mph": 18.06911277770996,
+        "op_loss_10to1": 0.022604696452617645,
+        "abstention_rate": 0.0
+      },
+      "CF_Spatial_Reversal": {
+        "overall_cov": 0.9335974356516831,
+        "transition_cov": 0.623989269975091,
+        "shock_onset_cov": 0.26558732345849123,
+        "eff_width_mph": 15.402581214904785,
+        "op_loss_10to1": 0.023656615987420082,
+        "abstention_rate": 0.0844983913424978
+      }
+    }
+  }
+}

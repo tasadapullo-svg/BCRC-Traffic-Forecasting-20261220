@@ -1,0 +1,20 @@
+{
+  "parquet_path": "E:\\拒稿_01_JEV_20260930_Transportmetrica A Transport Science - 快捷方式\\03_Traffic-Jev-V1.0_最新主项目\\20261213_Traffic-Jev-V1.0\\V3_0_P001_KW_BCRC_Prep\\results_step3_falsification\\m1_logs\\m1_tennessee_i24w_h12_predictions_residuals.parquet",
+  "parquet_rows": 30627,
+  "ACI_Delayed": {
+    "overall_cov": 0.876,
+    "expost_transition_cov": 0.8226,
+    "exante_highrisk_cov": 0.6485,
+    "downside_miss_rate_all": 0.014,
+    "downside_miss_rate_expost_trans": 0.0731,
+    "mean_width_mph": 11.717
+  },
+  "Conformal_PID_Full": {
+    "overall_cov": 0.8779,
+    "expost_transition_cov": 0.8329,
+    "exante_highrisk_cov": 0.6653,
+    "downside_miss_rate_all": 0.0202,
+    "downside_miss_rate_expost_trans": 0.066,
+    "mean_width_mph": 18.712
+  }
+}

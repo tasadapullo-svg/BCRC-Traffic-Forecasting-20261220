@@ -1,0 +1,2768 @@
+{
+  "autofail_stress_3seeds": {
+    "Tennessee_I24_W": {
+      "h6_30min": {
+        "drop_0pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8527,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.8268,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7824,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1102,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 6.896,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.8519,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.8167,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.8749,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8253,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.059,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 9.0789,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.0585,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.8725,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.8457,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8105,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0673,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 9.8117,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.9343,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.8646,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.8859,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8445,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0335,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 10.7315,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.0015,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.8633,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.8859,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8448,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0335,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 10.7481,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.0041,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        },
+        "drop_10pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.816,
+              "std": 0.0024
+            },
+            "expost_transition_cov": {
+              "mean": 0.6947,
+              "std": 0.0088
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7938,
+              "std": 0.0132
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2571,
+              "std": 0.0111
+            },
+            "mean_width_mph": {
+              "mean": 6.896,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.0509,
+              "std": 0.0409
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.7766,
+              "std": 0.0039
+            },
+            "expost_transition_cov": {
+              "mean": 0.7275,
+              "std": 0.0183
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8076,
+              "std": 0.0108
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2121,
+              "std": 0.0147
+            },
+            "mean_width_mph": {
+              "mean": 9.0856,
+              "std": 0.0601
+            },
+            "L_eng_net": {
+              "mean": 1.2293,
+              "std": 0.0343
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.8627,
+              "std": 0.0002
+            },
+            "expost_transition_cov": {
+              "mean": 0.7904,
+              "std": 0.0018
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8186,
+              "std": 0.0082
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1421,
+              "std": 0.0055
+            },
+            "mean_width_mph": {
+              "mean": 10.2111,
+              "std": 0.0171
+            },
+            "L_eng_net": {
+              "mean": 1.0442,
+              "std": 0.0101
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.8473,
+              "std": 0.0012
+            },
+            "expost_transition_cov": {
+              "mean": 0.7651,
+              "std": 0.0073
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8404,
+              "std": 0.0028
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.166,
+              "std": 0.0053
+            },
+            "mean_width_mph": {
+              "mean": 10.9803,
+              "std": 0.0478
+            },
+            "L_eng_net": {
+              "mean": 1.1492,
+              "std": 0.0125
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.8461,
+              "std": 0.001
+            },
+            "expost_transition_cov": {
+              "mean": 0.7655,
+              "std": 0.007
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8409,
+              "std": 0.0028
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1658,
+              "std": 0.0051
+            },
+            "mean_width_mph": {
+              "mean": 10.9923,
+              "std": 0.0428
+            },
+            "L_eng_net": {
+              "mean": 1.1513,
+              "std": 0.012
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        },
+        "drop_20pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8048,
+              "std": 0.0116
+            },
+            "expost_transition_cov": {
+              "mean": 0.724,
+              "std": 0.0656
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7939,
+              "std": 0.0261
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2241,
+              "std": 0.0703
+            },
+            "mean_width_mph": {
+              "mean": 6.896,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.0132,
+              "std": 0.0902
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.7591,
+              "std": 0.0098
+            },
+            "expost_transition_cov": {
+              "mean": 0.7733,
+              "std": 0.0745
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8112,
+              "std": 0.0217
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1687,
+              "std": 0.0746
+            },
+            "mean_width_mph": {
+              "mean": 8.8372,
+              "std": 0.0784
+            },
+            "L_eng_net": {
+              "mean": 1.1843,
+              "std": 0.0834
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.8603,
+              "std": 0.0029
+            },
+            "expost_transition_cov": {
+              "mean": 0.8009,
+              "std": 0.0265
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8264,
+              "std": 0.0092
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1244,
+              "std": 0.0352
+            },
+            "mean_width_mph": {
+              "mean": 10.191,
+              "std": 0.1685
+            },
+            "L_eng_net": {
+              "mean": 1.0236,
+              "std": 0.0493
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.8437,
+              "std": 0.0052
+            },
+            "expost_transition_cov": {
+              "mean": 0.8077,
+              "std": 0.0552
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8496,
+              "std": 0.0041
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1206,
+              "std": 0.06
+            },
+            "mean_width_mph": {
+              "mean": 10.8012,
+              "std": 0.1122
+            },
+            "L_eng_net": {
+              "mean": 1.0979,
+              "std": 0.0653
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.8434,
+              "std": 0.0053
+            },
+            "expost_transition_cov": {
+              "mean": 0.8082,
+              "std": 0.0557
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8504,
+              "std": 0.0046
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.12,
+              "std": 0.0605
+            },
+            "mean_width_mph": {
+              "mean": 10.831,
+              "std": 0.1025
+            },
+            "L_eng_net": {
+              "mean": 1.0999,
+              "std": 0.0647
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        },
+        "drop_40pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.7362,
+              "std": 0.0123
+            },
+            "expost_transition_cov": {
+              "mean": 0.5584,
+              "std": 0.101
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.803,
+              "std": 0.0323
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.4088,
+              "std": 0.0997
+            },
+            "mean_width_mph": {
+              "mean": 6.896,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.3272,
+              "std": 0.0678
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.6713,
+              "std": 0.0155
+            },
+            "expost_transition_cov": {
+              "mean": 0.5862,
+              "std": 0.1021
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7962,
+              "std": 0.0293
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.3684,
+              "std": 0.0992
+            },
+            "mean_width_mph": {
+              "mean": 8.4112,
+              "std": 0.2024
+            },
+            "L_eng_net": {
+              "mean": 1.4819,
+              "std": 0.0852
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.8455,
+              "std": 0.0036
+            },
+            "expost_transition_cov": {
+              "mean": 0.7417,
+              "std": 0.0439
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8304,
+              "std": 0.0182
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2086,
+              "std": 0.0474
+            },
+            "mean_width_mph": {
+              "mean": 10.7078,
+              "std": 0.1911
+            },
+            "L_eng_net": {
+              "mean": 1.1529,
+              "std": 0.045
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.8168,
+              "std": 0.0084
+            },
+            "expost_transition_cov": {
+              "mean": 0.6466,
+              "std": 0.0905
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8448,
+              "std": 0.0236
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.3005,
+              "std": 0.0914
+            },
+            "mean_width_mph": {
+              "mean": 10.7644,
+              "std": 0.1035
+            },
+            "L_eng_net": {
+              "mean": 1.2954,
+              "std": 0.0665
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.8162,
+              "std": 0.0081
+            },
+            "expost_transition_cov": {
+              "mean": 0.6477,
+              "std": 0.0907
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8455,
+              "std": 0.0237
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2996,
+              "std": 0.0916
+            },
+            "mean_width_mph": {
+              "mean": 10.8036,
+              "std": 0.09
+            },
+            "L_eng_net": {
+              "mean": 1.298,
+              "std": 0.0659
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        }
+      },
+      "h12_60min": {
+        "drop_0pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8814,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.8831,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6297,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0605,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 14.2442,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.6909,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.8546,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.9012,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6297,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.03,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 13.8178,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.7106,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.8904,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.8562,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6212,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.064,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 13.9368,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.6876,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.8683,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.9,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6343,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.03,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 14.1888,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.7085,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.8665,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.9,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6348,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.03,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 14.1776,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.7098,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        },
+        "drop_10pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8704,
+              "std": 0.0022
+            },
+            "expost_transition_cov": {
+              "mean": 0.7511,
+              "std": 0.0078
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6218,
+              "std": 0.0076
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2093,
+              "std": 0.0068
+            },
+            "mean_width_mph": {
+              "mean": 14.2442,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.8387,
+              "std": 0.0139
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.8233,
+              "std": 0.0031
+            },
+            "expost_transition_cov": {
+              "mean": 0.7566,
+              "std": 0.006
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6097,
+              "std": 0.0072
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.178,
+              "std": 0.0039
+            },
+            "mean_width_mph": {
+              "mean": 13.6588,
+              "std": 0.1217
+            },
+            "L_eng_net": {
+              "mean": 0.8624,
+              "std": 0.0167
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.8861,
+              "std": 0.0004
+            },
+            "expost_transition_cov": {
+              "mean": 0.7951,
+              "std": 0.003
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6078,
+              "std": 0.0069
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.145,
+              "std": 0.0057
+            },
+            "mean_width_mph": {
+              "mean": 13.9939,
+              "std": 0.0182
+            },
+            "L_eng_net": {
+              "mean": 0.7731,
+              "std": 0.0079
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.8531,
+              "std": 0.0026
+            },
+            "expost_transition_cov": {
+              "mean": 0.7764,
+              "std": 0.008
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6197,
+              "std": 0.0052
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1605,
+              "std": 0.0058
+            },
+            "mean_width_mph": {
+              "mean": 14.164,
+              "std": 0.1081
+            },
+            "L_eng_net": {
+              "mean": 0.8311,
+              "std": 0.0129
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.8515,
+              "std": 0.0024
+            },
+            "expost_transition_cov": {
+              "mean": 0.7764,
+              "std": 0.008
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6198,
+              "std": 0.0051
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1605,
+              "std": 0.0058
+            },
+            "mean_width_mph": {
+              "mean": 14.1585,
+              "std": 0.0904
+            },
+            "L_eng_net": {
+              "mean": 0.8325,
+              "std": 0.0127
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        },
+        "drop_20pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8798,
+              "std": 0.0084
+            },
+            "expost_transition_cov": {
+              "mean": 0.792,
+              "std": 0.0667
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6914,
+              "std": 0.027
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1634,
+              "std": 0.0718
+            },
+            "mean_width_mph": {
+              "mean": 14.2442,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.7884,
+              "std": 0.0756
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.8147,
+              "std": 0.0116
+            },
+            "expost_transition_cov": {
+              "mean": 0.8177,
+              "std": 0.0655
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6808,
+              "std": 0.0262
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1231,
+              "std": 0.067
+            },
+            "mean_width_mph": {
+              "mean": 12.9473,
+              "std": 0.0847
+            },
+            "L_eng_net": {
+              "mean": 0.8039,
+              "std": 0.0778
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.8934,
+              "std": 0.0037
+            },
+            "expost_transition_cov": {
+              "mean": 0.8125,
+              "std": 0.0321
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6782,
+              "std": 0.0207
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.122,
+              "std": 0.0406
+            },
+            "mean_width_mph": {
+              "mean": 13.4819,
+              "std": 0.2037
+            },
+            "L_eng_net": {
+              "mean": 0.7239,
+              "std": 0.0484
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.8545,
+              "std": 0.0071
+            },
+            "expost_transition_cov": {
+              "mean": 0.8222,
+              "std": 0.0585
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6865,
+              "std": 0.0221
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1151,
+              "std": 0.0623
+            },
+            "mean_width_mph": {
+              "mean": 13.4389,
+              "std": 0.1296
+            },
+            "L_eng_net": {
+              "mean": 0.7685,
+              "std": 0.0679
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.8539,
+              "std": 0.0072
+            },
+            "expost_transition_cov": {
+              "mean": 0.8225,
+              "std": 0.0588
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6867,
+              "std": 0.022
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1148,
+              "std": 0.0627
+            },
+            "mean_width_mph": {
+              "mean": 13.4574,
+              "std": 0.1194
+            },
+            "L_eng_net": {
+              "mean": 0.7696,
+              "std": 0.0677
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        },
+        "drop_40pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8674,
+              "std": 0.0096
+            },
+            "expost_transition_cov": {
+              "mean": 0.6045,
+              "std": 0.1104
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7408,
+              "std": 0.0285
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.368,
+              "std": 0.1119
+            },
+            "mean_width_mph": {
+              "mean": 14.2442,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.0165,
+              "std": 0.0611
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.7521,
+              "std": 0.0176
+            },
+            "expost_transition_cov": {
+              "mean": 0.6378,
+              "std": 0.0955
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7313,
+              "std": 0.0441
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.3141,
+              "std": 0.0946
+            },
+            "mean_width_mph": {
+              "mean": 12.0368,
+              "std": 0.1929
+            },
+            "L_eng_net": {
+              "mean": 1.0467,
+              "std": 0.0915
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.889,
+              "std": 0.0025
+            },
+            "expost_transition_cov": {
+              "mean": 0.7343,
+              "std": 0.053
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7287,
+              "std": 0.0199
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2223,
+              "std": 0.0575
+            },
+            "mean_width_mph": {
+              "mean": 13.4246,
+              "std": 0.1405
+            },
+            "L_eng_net": {
+              "mean": 0.821,
+              "std": 0.0379
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.8268,
+              "std": 0.0114
+            },
+            "expost_transition_cov": {
+              "mean": 0.6583,
+              "std": 0.0894
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7394,
+              "std": 0.037
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2943,
+              "std": 0.089
+            },
+            "mean_width_mph": {
+              "mean": 12.7482,
+              "std": 0.0884
+            },
+            "L_eng_net": {
+              "mean": 0.9483,
+              "std": 0.0776
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.826,
+              "std": 0.0111
+            },
+            "expost_transition_cov": {
+              "mean": 0.6591,
+              "std": 0.0894
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7396,
+              "std": 0.037
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2936,
+              "std": 0.089
+            },
+            "mean_width_mph": {
+              "mean": 12.7855,
+              "std": 0.0601
+            },
+            "L_eng_net": {
+              "mean": 0.9492,
+              "std": 0.0772
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        }
+      }
+    },
+    "METR-LA": {
+      "h6_30min": {
+        "drop_0pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.884,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.6404,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6579,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2582,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 13.3341,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.2942,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.9013,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.8687,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8782,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1109,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 13.7876,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.0524,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.8989,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.8383,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7617,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0244,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 28.0849,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.2368,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.9006,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.9383,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9175,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0298,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 19.6293,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.93,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.9006,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.9383,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9175,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0298,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 19.6118,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.9294,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        },
+        "drop_10pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8753,
+              "std": 0.0028
+            },
+            "expost_transition_cov": {
+              "mean": 0.6162,
+              "std": 0.0056
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.632,
+              "std": 0.0119
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2956,
+              "std": 0.0097
+            },
+            "mean_width_mph": {
+              "mean": 13.3341,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.4074,
+              "std": 0.0379
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.9031,
+              "std": 0.001
+            },
+            "expost_transition_cov": {
+              "mean": 0.8675,
+              "std": 0.0023
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8753,
+              "std": 0.0018
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1184,
+              "std": 0.0043
+            },
+            "mean_width_mph": {
+              "mean": 14.7183,
+              "std": 0.1192
+            },
+            "L_eng_net": {
+              "mean": 1.1015,
+              "std": 0.0189
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.899,
+              "std": 0.0002
+            },
+            "expost_transition_cov": {
+              "mean": 0.8515,
+              "std": 0.0031
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.77,
+              "std": 0.0015
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0237,
+              "std": 0.0002
+            },
+            "mean_width_mph": {
+              "mean": 28.9074,
+              "std": 0.1095
+            },
+            "L_eng_net": {
+              "mean": 1.2691,
+              "std": 0.0042
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.9008,
+              "std": 0.0003
+            },
+            "expost_transition_cov": {
+              "mean": 0.9449,
+              "std": 0.0026
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9253,
+              "std": 0.0035
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0298,
+              "std": 0.0003
+            },
+            "mean_width_mph": {
+              "mean": 20.6222,
+              "std": 0.2012
+            },
+            "L_eng_net": {
+              "mean": 0.9692,
+              "std": 0.0098
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.9008,
+              "std": 0.0003
+            },
+            "expost_transition_cov": {
+              "mean": 0.9449,
+              "std": 0.0026
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9253,
+              "std": 0.0035
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0298,
+              "std": 0.0003
+            },
+            "mean_width_mph": {
+              "mean": 20.5951,
+              "std": 0.1918
+            },
+            "L_eng_net": {
+              "mean": 0.9682,
+              "std": 0.0095
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        },
+        "drop_20pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8664,
+              "std": 0.0011
+            },
+            "expost_transition_cov": {
+              "mean": 0.5926,
+              "std": 0.004
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6044,
+              "std": 0.005
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.3302,
+              "std": 0.0011
+            },
+            "mean_width_mph": {
+              "mean": 13.3341,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.5258,
+              "std": 0.02
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.9019,
+              "std": 0.0018
+            },
+            "expost_transition_cov": {
+              "mean": 0.8615,
+              "std": 0.0041
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.863,
+              "std": 0.0054
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1282,
+              "std": 0.0041
+            },
+            "mean_width_mph": {
+              "mean": 15.4334,
+              "std": 0.0466
+            },
+            "L_eng_net": {
+              "mean": 1.1596,
+              "std": 0.0176
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.8991,
+              "std": 0.0002
+            },
+            "expost_transition_cov": {
+              "mean": 0.8654,
+              "std": 0.0026
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7833,
+              "std": 0.0033
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0229,
+              "std": 0.0004
+            },
+            "mean_width_mph": {
+              "mean": 30.1795,
+              "std": 0.061
+            },
+            "L_eng_net": {
+              "mean": 1.3191,
+              "std": 0.0025
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.9004,
+              "std": 0.0004
+            },
+            "expost_transition_cov": {
+              "mean": 0.949,
+              "std": 0.0004
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9284,
+              "std": 0.0017
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0301,
+              "std": 0.0004
+            },
+            "mean_width_mph": {
+              "mean": 21.6496,
+              "std": 0.1549
+            },
+            "L_eng_net": {
+              "mean": 1.0142,
+              "std": 0.0076
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.9004,
+              "std": 0.0004
+            },
+            "expost_transition_cov": {
+              "mean": 0.949,
+              "std": 0.0004
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9284,
+              "std": 0.0017
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0301,
+              "std": 0.0004
+            },
+            "mean_width_mph": {
+              "mean": 21.6113,
+              "std": 0.1514
+            },
+            "L_eng_net": {
+              "mean": 1.0128,
+              "std": 0.0075
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        },
+        "drop_40pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8524,
+              "std": 0.0015
+            },
+            "expost_transition_cov": {
+              "mean": 0.5425,
+              "std": 0.0044
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.57,
+              "std": 0.0099
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.3952,
+              "std": 0.0063
+            },
+            "mean_width_mph": {
+              "mean": 13.3341,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.6819,
+              "std": 0.0224
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.9103,
+              "std": 0.0026
+            },
+            "expost_transition_cov": {
+              "mean": 0.8676,
+              "std": 0.0022
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8739,
+              "std": 0.0042
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1245,
+              "std": 0.004
+            },
+            "mean_width_mph": {
+              "mean": 17.3866,
+              "std": 0.0657
+            },
+            "L_eng_net": {
+              "mean": 1.2006,
+              "std": 0.0185
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.899,
+              "std": 0.0004
+            },
+            "expost_transition_cov": {
+              "mean": 0.8854,
+              "std": 0.0029
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7915,
+              "std": 0.0036
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0219,
+              "std": 0.0001
+            },
+            "mean_width_mph": {
+              "mean": 31.5795,
+              "std": 0.5566
+            },
+            "L_eng_net": {
+              "mean": 1.3745,
+              "std": 0.0223
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.9012,
+              "std": 0.0003
+            },
+            "expost_transition_cov": {
+              "mean": 0.952,
+              "std": 0.0029
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9343,
+              "std": 0.0029
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0302,
+              "std": 0.0003
+            },
+            "mean_width_mph": {
+              "mean": 23.5039,
+              "std": 0.1642
+            },
+            "L_eng_net": {
+              "mean": 1.0832,
+              "std": 0.0076
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.9012,
+              "std": 0.0003
+            },
+            "expost_transition_cov": {
+              "mean": 0.952,
+              "std": 0.0029
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9343,
+              "std": 0.0029
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0302,
+              "std": 0.0003
+            },
+            "mean_width_mph": {
+              "mean": 23.4722,
+              "std": 0.159
+            },
+            "L_eng_net": {
+              "mean": 1.082,
+              "std": 0.0074
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        }
+      },
+      "h12_60min": {
+        "drop_0pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8842,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.6499,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6489,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2602,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 15.1226,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.2923,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.8996,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.8737,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8785,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1092,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 15.7136,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.0527,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.8992,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.8516,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7512,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0193,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 33.09,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.2724,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.9006,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.9452,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9126,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0279,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 22.8863,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.9494,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.9006,
+              "std": 0.0
+            },
+            "expost_transition_cov": {
+              "mean": 0.9452,
+              "std": 0.0
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9126,
+              "std": 0.0
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0279,
+              "std": 0.0
+            },
+            "mean_width_mph": {
+              "mean": 22.8236,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 0.9473,
+              "std": 0.0
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        },
+        "drop_10pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8788,
+              "std": 0.0018
+            },
+            "expost_transition_cov": {
+              "mean": 0.6304,
+              "std": 0.0032
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6343,
+              "std": 0.0086
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.2924,
+              "std": 0.0073
+            },
+            "mean_width_mph": {
+              "mean": 15.1226,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.3837,
+              "std": 0.0301
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.9013,
+              "std": 0.0011
+            },
+            "expost_transition_cov": {
+              "mean": 0.8725,
+              "std": 0.0021
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8785,
+              "std": 0.0022
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.116,
+              "std": 0.003
+            },
+            "mean_width_mph": {
+              "mean": 16.4203,
+              "std": 0.115
+            },
+            "L_eng_net": {
+              "mean": 1.0899,
+              "std": 0.0127
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.8996,
+              "std": 0.0003
+            },
+            "expost_transition_cov": {
+              "mean": 0.8624,
+              "std": 0.0025
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7605,
+              "std": 0.0017
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0188,
+              "std": 0.0001
+            },
+            "mean_width_mph": {
+              "mean": 33.6312,
+              "std": 0.0925
+            },
+            "L_eng_net": {
+              "mean": 1.2909,
+              "std": 0.0033
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.9009,
+              "std": 0.0002
+            },
+            "expost_transition_cov": {
+              "mean": 0.9507,
+              "std": 0.0024
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9212,
+              "std": 0.0039
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0278,
+              "std": 0.0001
+            },
+            "mean_width_mph": {
+              "mean": 23.6334,
+              "std": 0.1284
+            },
+            "L_eng_net": {
+              "mean": 0.975,
+              "std": 0.0053
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.9009,
+              "std": 0.0002
+            },
+            "expost_transition_cov": {
+              "mean": 0.9507,
+              "std": 0.0024
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9212,
+              "std": 0.0039
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0278,
+              "std": 0.0001
+            },
+            "mean_width_mph": {
+              "mean": 23.5656,
+              "std": 0.1229
+            },
+            "L_eng_net": {
+              "mean": 0.9728,
+              "std": 0.0051
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        },
+        "drop_20pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8734,
+              "std": 0.0013
+            },
+            "expost_transition_cov": {
+              "mean": 0.6122,
+              "std": 0.0019
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.6218,
+              "std": 0.0058
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.3231,
+              "std": 0.0055
+            },
+            "mean_width_mph": {
+              "mean": 15.1226,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.4796,
+              "std": 0.0281
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.9001,
+              "std": 0.0017
+            },
+            "expost_transition_cov": {
+              "mean": 0.8659,
+              "std": 0.0038
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.87,
+              "std": 0.0045
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1255,
+              "std": 0.0039
+            },
+            "mean_width_mph": {
+              "mean": 16.8701,
+              "std": 0.0457
+            },
+            "L_eng_net": {
+              "mean": 1.1342,
+              "std": 0.0162
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.8998,
+              "std": 0.0001
+            },
+            "expost_transition_cov": {
+              "mean": 0.8764,
+              "std": 0.0042
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7768,
+              "std": 0.0059
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0181,
+              "std": 0.0002
+            },
+            "mean_width_mph": {
+              "mean": 34.5351,
+              "std": 0.1025
+            },
+            "L_eng_net": {
+              "mean": 1.322,
+              "std": 0.0037
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.9006,
+              "std": 0.0003
+            },
+            "expost_transition_cov": {
+              "mean": 0.9536,
+              "std": 0.0006
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9248,
+              "std": 0.0022
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0281,
+              "std": 0.0003
+            },
+            "mean_width_mph": {
+              "mean": 24.3692,
+              "std": 0.1408
+            },
+            "L_eng_net": {
+              "mean": 1.0041,
+              "std": 0.0066
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.9006,
+              "std": 0.0003
+            },
+            "expost_transition_cov": {
+              "mean": 0.9536,
+              "std": 0.0006
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9248,
+              "std": 0.0022
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0281,
+              "std": 0.0003
+            },
+            "mean_width_mph": {
+              "mean": 24.2911,
+              "std": 0.1378
+            },
+            "L_eng_net": {
+              "mean": 1.0016,
+              "std": 0.0065
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        },
+        "drop_40pct": {
+          "Split_CP": {
+            "overall_cov": {
+              "mean": 0.8619,
+              "std": 0.0016
+            },
+            "expost_transition_cov": {
+              "mean": 0.5687,
+              "std": 0.0044
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.5945,
+              "std": 0.0086
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.3784,
+              "std": 0.0071
+            },
+            "mean_width_mph": {
+              "mean": 15.1226,
+              "std": 0.0
+            },
+            "L_eng_net": {
+              "mean": 1.6167,
+              "std": 0.0215
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "CQR": {
+            "overall_cov": {
+              "mean": 0.9047,
+              "std": 0.0023
+            },
+            "expost_transition_cov": {
+              "mean": 0.8674,
+              "std": 0.0018
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.8761,
+              "std": 0.0023
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.1254,
+              "std": 0.0038
+            },
+            "mean_width_mph": {
+              "mean": 18.4083,
+              "std": 0.1029
+            },
+            "L_eng_net": {
+              "mean": 1.1739,
+              "std": 0.0139
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_PID": {
+            "overall_cov": {
+              "mean": 0.9,
+              "std": 0.0004
+            },
+            "expost_transition_cov": {
+              "mean": 0.893,
+              "std": 0.0028
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.7863,
+              "std": 0.0036
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0177,
+              "std": 0.0001
+            },
+            "mean_width_mph": {
+              "mean": 35.5865,
+              "std": 0.4591
+            },
+            "L_eng_net": {
+              "mean": 1.3585,
+              "std": 0.0163
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Asymmetric_CQR_PID": {
+            "overall_cov": {
+              "mean": 0.9012,
+              "std": 0.0003
+            },
+            "expost_transition_cov": {
+              "mean": 0.9553,
+              "std": 0.0024
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9275,
+              "std": 0.0031
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0278,
+              "std": 0.0002
+            },
+            "mean_width_mph": {
+              "mean": 25.9148,
+              "std": 0.0724
+            },
+            "L_eng_net": {
+              "mean": 1.0556,
+              "std": 0.0037
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          },
+          "Obs_Aware_BCRC": {
+            "overall_cov": {
+              "mean": 0.9012,
+              "std": 0.0003
+            },
+            "expost_transition_cov": {
+              "mean": 0.9553,
+              "std": 0.0024
+            },
+            "exante_highrisk_cov": {
+              "mean": 0.9275,
+              "std": 0.0031
+            },
+            "downside_miss_rate_expost_trans": {
+              "mean": 0.0278,
+              "std": 0.0002
+            },
+            "mean_width_mph": {
+              "mean": 25.8402,
+              "std": 0.0645
+            },
+            "L_eng_net": {
+              "mean": 1.0531,
+              "std": 0.0034
+            },
+            "human_budget_util": {
+              "mean": 0.0,
+              "std": 0.0
+            },
+            "review_roi": {
+              "mean": 0.0,
+              "std": 0.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

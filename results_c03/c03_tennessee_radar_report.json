@@ -1,0 +1,377 @@
+{
+  "dates": [
+    "2023-11-13",
+    "2023-11-14",
+    "2023-11-15",
+    "2023-11-16",
+    "2023-11-17",
+    "2023-11-18",
+    "2023-11-19"
+  ],
+  "num_5min_steps": 2016,
+  "raw_rows_total": 42338692,
+  "mainline_rows": 19983379,
+  "raw_valid_speed_ratio": 0.900443313415614,
+  "corridors": {
+    "I24_E": {
+      "stations_raw": 77,
+      "stations_kept_ge20pct": 77,
+      "milepost_range": [
+        43.1,
+        80.7
+      ],
+      "median_spacing_km": 0.6437360000000092,
+      "overall_valid_ratio": 0.979057153164296,
+      "missing_ratio": 0.02094284683570402,
+      "regime_shares": {
+        "free_gt55": 0.8791493673551299,
+        "transition_25_55": 0.0965252235476803,
+        "congested_lt25": 0.02432540909718978
+      },
+      "overall_dip": {
+        "dip_stat": 0.29856390271491434,
+        "dip_pvalue": 0.004975124378109453,
+        "n": 151981
+      },
+      "transition_conditional_bimodality": {
+        "h3_15min": {
+          "n_samples": 14648,
+          "dip_stat": 0.16683465931226832,
+          "dip_pvalue": 0.0033222591362126247,
+          "gmm": {
+            "n_fit": 14648,
+            "bic_1comp": 111554.74183168416,
+            "bic_2comp": 111617.92764834492,
+            "delta_bic_1_minus_2": -63.185816660756245,
+            "mode_low_mph": 37.86648000718759,
+            "std_low_mph": 9.026661661973305,
+            "weight_low": 0.7260548235595345,
+            "mode_high_mph": 51.27398192127229,
+            "std_high_mph": 9.316132240179707,
+            "weight_high": 0.2739451764404654,
+            "ashman_D": 1.461700192615787,
+            "valley_30_45_share": 0.5509284543965046
+          }
+        },
+        "h6_30min": {
+          "n_samples": 14627,
+          "dip_stat": 0.15618313439707648,
+          "dip_pvalue": 0.0033222591362126247,
+          "gmm": {
+            "n_fit": 14627,
+            "bic_1comp": 114522.49821578526,
+            "bic_2comp": 114461.26466457064,
+            "delta_bic_1_minus_2": 61.23355121462373,
+            "mode_low_mph": 37.795611432878836,
+            "std_low_mph": 9.455380200589635,
+            "weight_low": 0.7361738325029984,
+            "mode_high_mph": 54.81479189580899,
+            "std_high_mph": 9.71736096989465,
+            "weight_high": 0.2638261674970015,
+            "ashman_D": 1.7751861038626437,
+            "valley_30_45_share": 0.5216380665891844
+          }
+        },
+        "h12_60min": {
+          "n_samples": 14590,
+          "dip_stat": 0.1453662839008684,
+          "dip_pvalue": 0.0033222591362126247,
+          "gmm": {
+            "n_fit": 14590,
+            "bic_1comp": 117265.39852714312,
+            "bic_2comp": 116997.06903152949,
+            "delta_bic_1_minus_2": 268.3294956136233,
+            "mode_low_mph": 37.82985333845824,
+            "std_low_mph": 9.970093373544445,
+            "weight_low": 0.740730659058783,
+            "mode_high_mph": 58.99361099911719,
+            "std_high_mph": 9.06266556274952,
+            "weight_high": 0.2592693409412171,
+            "ashman_D": 2.221406247462755,
+            "valley_30_45_share": 0.49108978752570254
+          }
+        }
+      },
+      "backward_shockwaves": {
+        "pair_level_events": 24,
+        "independent_episodes": 12,
+        "median_wave_speed_kmh": 8.690436000000055,
+        "iqr_wave_speed_kmh": [
+          7.7248319999999735,
+          11.587248000000027
+        ]
+      },
+      "saved_npz": "E:\\拒稿_01_JEV_20260930_Transportmetrica A Transport Science - 快捷方式\\03_Traffic-Jev-V1.0_最新主项目\\20261213_Traffic-Jev-V1.0\\V3_0_P001_KW_BCRC_Prep\\data_processed\\tennessee_r3_I24_E_5min.npz"
+    },
+    "I24_W": {
+      "stations_raw": 83,
+      "stations_kept_ge20pct": 83,
+      "milepost_range": [
+        43.1,
+        80.7
+      ],
+      "median_spacing_km": 0.6437359999999978,
+      "overall_valid_ratio": 0.9805651176133103,
+      "missing_ratio": 0.019434882386689667,
+      "regime_shares": {
+        "free_gt55": 0.8513310904702699,
+        "transition_25_55": 0.12409493161705551,
+        "congested_lt25": 0.024573977912674613
+      },
+      "overall_dip": {
+        "dip_stat": 0.30033079346012725,
+        "dip_pvalue": 0.004975124378109453,
+        "n": 164076
+      },
+      "transition_conditional_bimodality": {
+        "h3_15min": {
+          "n_samples": 20337,
+          "dip_stat": 0.1904560289258637,
+          "dip_pvalue": 0.0033222591362126247,
+          "gmm": {
+            "n_fit": 20337,
+            "bic_1comp": 155706.07964423968,
+            "bic_2comp": 153772.46940078255,
+            "delta_bic_1_minus_2": 1933.6102434571367,
+            "mode_low_mph": 35.89854745180591,
+            "std_low_mph": 7.526881400475478,
+            "weight_low": 0.7484131990782779,
+            "mode_high_mph": 52.340376730568046,
+            "std_high_mph": 10.98274055055594,
+            "weight_high": 0.2515868009217222,
+            "ashman_D": 1.7463928979059384,
+            "valley_30_45_share": 0.586468013964695
+          }
+        },
+        "h6_30min": {
+          "n_samples": 20318,
+          "dip_stat": 0.1726374335001375,
+          "dip_pvalue": 0.0033222591362126247,
+          "gmm": {
+            "n_fit": 20318,
+            "bic_1comp": 160489.0852484122,
+            "bic_2comp": 157419.3389067893,
+            "delta_bic_1_minus_2": 3069.7463416229,
+            "mode_low_mph": 36.05294074549215,
+            "std_low_mph": 7.834115755911743,
+            "weight_low": 0.7656644768407319,
+            "mode_high_mph": 57.38249265864213,
+            "std_high_mph": 11.119177566476376,
+            "weight_high": 0.23433552315926814,
+            "ashman_D": 2.2176843883908877,
+            "valley_30_45_share": 0.5607343242445123
+          }
+        },
+        "h12_60min": {
+          "n_samples": 20282,
+          "dip_stat": 0.14988257517788792,
+          "dip_pvalue": 0.0033222591362126247,
+          "gmm": {
+            "n_fit": 20282,
+            "bic_1comp": 165469.61138809743,
+            "bic_2comp": 160344.39331928993,
+            "delta_bic_1_minus_2": 5125.218068807502,
+            "mode_low_mph": 37.86690542618056,
+            "std_low_mph": 9.513361669510262,
+            "weight_low": 0.8509690339446891,
+            "mode_high_mph": 69.1302031636069,
+            "std_high_mph": 4.727303226806689,
+            "weight_high": 0.14903096605531074,
+            "ashman_D": 4.161943884184065,
+            "valley_30_45_share": 0.5251947539690366
+          }
+        }
+      },
+      "backward_shockwaves": {
+        "pair_level_events": 22,
+        "independent_episodes": 18,
+        "median_wave_speed_kmh": 7.72483200000011,
+        "iqr_wave_speed_kmh": [
+          7.7248319999999735,
+          9.65604
+        ]
+      },
+      "saved_npz": "E:\\拒稿_01_JEV_20260930_Transportmetrica A Transport Science - 快捷方式\\03_Traffic-Jev-V1.0_最新主项目\\20261213_Traffic-Jev-V1.0\\V3_0_P001_KW_BCRC_Prep\\data_processed\\tennessee_r3_I24_W_5min.npz"
+    },
+    "I40_E": {
+      "stations_raw": 50,
+      "stations_kept_ge20pct": 50,
+      "milepost_range": [
+        196.4,
+        222.1
+      ],
+      "median_spacing_km": 0.6437360000000092,
+      "overall_valid_ratio": 0.9839880952380953,
+      "missing_ratio": 0.016011904761904727,
+      "regime_shares": {
+        "free_gt55": 0.636783417014498,
+        "transition_25_55": 0.3373056681386486,
+        "congested_lt25": 0.025910914846853386
+      },
+      "overall_dip": {
+        "dip_stat": 0.19949302928649204,
+        "dip_pvalue": 0.004975124378109453,
+        "n": 99186
+      },
+      "transition_conditional_bimodality": {
+        "h3_15min": {
+          "n_samples": 33407,
+          "dip_stat": 0.2242087622782094,
+          "dip_pvalue": 0.0033222591362126247,
+          "gmm": {
+            "n_fit": 33407,
+            "bic_1comp": 241332.20649878794,
+            "bic_2comp": 237301.83004553587,
+            "delta_bic_1_minus_2": 4030.3764532520727,
+            "mode_low_mph": 37.995764326867445,
+            "std_low_mph": 6.133712034364401,
+            "weight_low": 0.5017264803767847,
+            "mode_high_mph": 52.57034720389018,
+            "std_high_mph": 4.08092997412224,
+            "weight_high": 0.4982735196232153,
+            "ashman_D": 2.797728478766196,
+            "valley_30_45_share": 0.4210494806477684
+          }
+        },
+        "h6_30min": {
+          "n_samples": 33358,
+          "dip_stat": 0.22169982869989732,
+          "dip_pvalue": 0.0033222591362126247,
+          "gmm": {
+            "n_fit": 33358,
+            "bic_1comp": 243784.37029119933,
+            "bic_2comp": 241260.5636137049,
+            "delta_bic_1_minus_2": 2523.806677494431,
+            "mode_low_mph": 37.995310399610894,
+            "std_low_mph": 6.705040823054638,
+            "weight_low": 0.49995303097976446,
+            "mode_high_mph": 52.72898395424369,
+            "std_high_mph": 4.599069890485486,
+            "weight_high": 0.5000469690202356,
+            "ashman_D": 2.5626877540344415,
+            "valley_30_45_share": 0.4138737334372564
+          }
+        },
+        "h12_60min": {
+          "n_samples": 33253,
+          "dip_stat": 0.21641301658320924,
+          "dip_pvalue": 0.0033222591362126247,
+          "gmm": {
+            "n_fit": 33253,
+            "bic_1comp": 246562.16213551254,
+            "bic_2comp": 245181.0022356817,
+            "delta_bic_1_minus_2": 1381.1598998308473,
+            "mode_low_mph": 37.945435040748706,
+            "std_low_mph": 7.310196328867425,
+            "weight_low": 0.4913727285573601,
+            "mode_high_mph": 52.99117905565489,
+            "std_high_mph": 5.3046379879484835,
+            "weight_high": 0.5086272714426399,
+            "ashman_D": 2.3558179585383523,
+            "valley_30_45_share": 0.4020088413075512
+          }
+        }
+      },
+      "backward_shockwaves": {
+        "pair_level_events": 3,
+        "independent_episodes": 3,
+        "median_wave_speed_kmh": 7.72483200000011,
+        "iqr_wave_speed_kmh": [
+          7.72483200000011,
+          8.690436000000055
+        ]
+      },
+      "saved_npz": "E:\\拒稿_01_JEV_20260930_Transportmetrica A Transport Science - 快捷方式\\03_Traffic-Jev-V1.0_最新主项目\\20261213_Traffic-Jev-V1.0\\V3_0_P001_KW_BCRC_Prep\\data_processed\\tennessee_r3_I40_E_5min.npz"
+    },
+    "I40_W": {
+      "stations_raw": 53,
+      "stations_kept_ge20pct": 53,
+      "milepost_range": [
+        196.4,
+        222.1
+      ],
+      "median_spacing_km": 0.6437360000000092,
+      "overall_valid_ratio": 0.9848101976639713,
+      "missing_ratio": 0.015189802336028735,
+      "regime_shares": {
+        "free_gt55": 0.6177714421477786,
+        "transition_25_55": 0.3573675457353291,
+        "congested_lt25": 0.024861012116892373
+      },
+      "overall_dip": {
+        "dip_stat": 0.1906758653356423,
+        "dip_pvalue": 0.004975124378109453,
+        "n": 105225
+      },
+      "transition_conditional_bimodality": {
+        "h3_15min": {
+          "n_samples": 37553,
+          "dip_stat": 0.21424607601144635,
+          "dip_pvalue": 0.0033222591362126247,
+          "gmm": {
+            "n_fit": 37553,
+            "bic_1comp": 271864.8601186268,
+            "bic_2comp": 269461.3057161063,
+            "delta_bic_1_minus_2": 2403.5544025204726,
+            "mode_low_mph": 39.19249658030193,
+            "std_low_mph": 7.883132370868317,
+            "weight_low": 0.4772994484531896,
+            "mode_high_mph": 51.63632242203678,
+            "std_high_mph": 5.033581887184351,
+            "weight_high": 0.5227005515468103,
+            "ashman_D": 1.8815369057468352,
+            "valley_30_45_share": 0.39679919047745854
+          }
+        },
+        "h6_30min": {
+          "n_samples": 37508,
+          "dip_stat": 0.21649770779517014,
+          "dip_pvalue": 0.0033222591362126247,
+          "gmm": {
+            "n_fit": 37508,
+            "bic_1comp": 274904.09535891865,
+            "bic_2comp": 273097.3638163925,
+            "delta_bic_1_minus_2": 1806.7315425261622,
+            "mode_low_mph": 39.674142559497945,
+            "std_low_mph": 8.900455955425336,
+            "weight_low": 0.4744438937264535,
+            "mode_high_mph": 51.451716308147816,
+            "std_high_mph": 5.690534431871135,
+            "weight_high": 0.5255561062735465,
+            "ashman_D": 1.5766603730051671,
+            "valley_30_45_share": 0.38906366641783086
+          }
+        },
+        "h12_60min": {
+          "n_samples": 37432,
+          "dip_stat": 0.2109860074830412,
+          "dip_pvalue": 0.0033222591362126247,
+          "gmm": {
+            "n_fit": 37432,
+            "bic_1comp": 278006.70181410515,
+            "bic_2comp": 276782.08781662583,
+            "delta_bic_1_minus_2": 1224.6139974793186,
+            "mode_low_mph": 39.709386672485344,
+            "std_low_mph": 9.476282627505071,
+            "weight_low": 0.4503755340324818,
+            "mode_high_mph": 51.46683020075833,
+            "std_high_mph": 6.564958323725468,
+            "weight_high": 0.5496244659675181,
+            "ashman_D": 1.4423401055253595,
+            "valley_30_45_share": 0.37951485360119686
+          }
+        }
+      },
+      "backward_shockwaves": {
+        "pair_level_events": 7,
+        "independent_episodes": 5,
+        "median_wave_speed_kmh": 7.72483200000011,
+        "iqr_wave_speed_kmh": [
+          7.72483200000011,
+          8.690436000000055
+        ]
+      },
+      "saved_npz": "E:\\拒稿_01_JEV_20260930_Transportmetrica A Transport Science - 快捷方式\\03_Traffic-Jev-V1.0_最新主项目\\20261213_Traffic-Jev-V1.0\\V3_0_P001_KW_BCRC_Prep\\data_processed\\tennessee_r3_I40_W_5min.npz"
+    }
+  }
+}

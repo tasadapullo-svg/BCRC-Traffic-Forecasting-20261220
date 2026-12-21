@@ -1,0 +1,1 @@
+PASS | 130 observed rows, 66 historical rows, 8 fixed arms, 8 CTM arms, 55 fronts, 30 windows, 35 arrival scenarios, 9 review settings, 60 outage rows. Max real loss discrepancy 8.881784197001252e-16

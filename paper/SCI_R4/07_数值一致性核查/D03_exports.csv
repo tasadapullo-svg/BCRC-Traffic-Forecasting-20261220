@@ -1,0 +1,11 @@
+artifact,labels_or_cells,PNG_PDF_mean_abs_8bit,result
+Fig1.pdf,5,6.6214,PASS
+Fig2.pdf,25,3.2508,PASS
+Fig3.pdf,44,3.8978,PASS
+Fig4.pdf,25,3.5837,PASS
+Fig5.pdf,22,3.575,PASS
+Fig6.pdf,23,2.4014,PASS
+Fig7.pdf,20,1.9247,PASS
+Tables_1-5.pdf,227,—,PASS
+Tables_S1-S8.pdf,1639,—,PASS
+Captions.pdf,23,—,PASS

@@ -1,0 +1,6 @@
+﻿Period,Candidates,Censored,Retained,Upstream,Unresolved
+Train,40,5,35,22,13
+Validation,11,1,10,7,3
+Calibration,17,3,14,8,6
+Test,37,7,30,18,12
+All,105,16,89,55,34

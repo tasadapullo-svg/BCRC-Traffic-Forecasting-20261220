@@ -1,0 +1,10 @@
+﻿Split,Dates in 2023,Days,"1 min
+Speed %","1 min
+Full %","5 min
+Speed %","5 min
+Full %",Events,Fronts
+Training,11 Sep–1 Oct,21,99.46,98.66,99.23,96.09,35,22
+Validation,2–8 Oct,7,95.48,94.55,95.22,91.60,10,7
+Calibration,9–15 Oct,7,97.72,96.94,97.41,94.61,14,8
+Test,16–29 Oct,14,99.16,98.30,98.70,95.73,30,18
+All,11 Sep–29 Oct,49,98.56,97.72,98.25,95.13,89,55
